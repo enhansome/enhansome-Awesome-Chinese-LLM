@@ -28,7 +28,7 @@
                         "open_issues": 608,
                         "owner": "zai-org",
                         "repo": "ChatGLM-6B",
-                        "stars": 40826,
+                        "stars": 40823,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T04:22:18.720Z"
@@ -53,10 +53,10 @@
                         "language": "Python",
                         "license": "NOASSERTION",
                         "last_commit": "2024-06-27T04:05:08Z",
-                        "open_issues": 450,
+                        "open_issues": 449,
                         "owner": "zai-org",
                         "repo": "ChatGLM2-6B",
-                        "stars": 15470,
+                        "stars": 15471,
                         "topics": [
                           "chatglm",
                           "chatglm-6b",
@@ -89,7 +89,7 @@
                         "open_issues": 37,
                         "owner": "zai-org",
                         "repo": "ChatGLM3",
-                        "stars": 13626,
+                        "stars": 13625,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T04:22:18.720Z"
@@ -179,7 +179,7 @@
                         "open_issues": 8,
                         "owner": "InternLM",
                         "repo": "InternLM",
-                        "stars": 7277,
+                        "stars": 7278,
                         "topics": [
                           "chatbot",
                           "chinese",
@@ -324,7 +324,7 @@
                         "open_issues": 282,
                         "owner": "baichuan-inc",
                         "repo": "Baichuan2",
-                        "stars": 4068,
+                        "stars": 4067,
                         "topics": [
                           "artificial-intelligence",
                           "benchmark",
@@ -537,7 +537,7 @@
                         "open_issues": 5,
                         "owner": "ymcui",
                         "repo": "Chinese-LLaMA-Alpaca",
-                        "stars": 18912,
+                        "stars": 18916,
                         "topics": [
                           "alpaca",
                           "alpaca-2",
@@ -577,7 +577,7 @@
                         "open_issues": 6,
                         "owner": "ymcui",
                         "repo": "Chinese-LLaMA-Alpaca-2",
-                        "stars": 7100,
+                        "stars": 7101,
                         "topics": [
                           "64k",
                           "alpaca",
@@ -777,7 +777,7 @@
                         "open_issues": 87,
                         "owner": "OptimalScale",
                         "repo": "LMFlow",
-                        "stars": 8482,
+                        "stars": 8483,
                         "topics": [
                           "chatgpt",
                           "deep-learning",
@@ -813,7 +813,7 @@
                         "open_issues": 107,
                         "owner": "IDEA-CCNL",
                         "repo": "Fengshenbang-LM",
-                        "stars": 4116,
+                        "stars": 4117,
                         "topics": [
                           "aigc",
                           "chinese-nlp",
@@ -877,7 +877,7 @@
                         "open_issues": 244,
                         "owner": "OpenMOSS",
                         "repo": "MOSS",
-                        "stars": 12388,
+                        "stars": 12391,
                         "topics": [
                           "chatgpt",
                           "deep-learning",
@@ -979,7 +979,7 @@
                         "open_issues": 211,
                         "owner": "yangjianxin1",
                         "repo": "Firefly",
-                        "stars": 6638,
+                        "stars": 6639,
                         "topics": [
                           "alpaca",
                           "aquila",
@@ -1153,7 +1153,7 @@
                         "open_issues": 2,
                         "owner": "FlagAI-Open",
                         "repo": "FlagAI",
-                        "stars": 3862,
+                        "stars": 3863,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T04:22:18.720Z"
@@ -1241,7 +1241,7 @@
                         "open_issues": 0,
                         "owner": "zjunlp",
                         "repo": "KnowLM",
-                        "stars": 1383,
+                        "stars": 1382,
                         "topics": [
                           "bilingual",
                           "chinese",
@@ -1425,7 +1425,7 @@
                         "open_issues": 0,
                         "owner": "wenge-research",
                         "repo": "YAYI",
-                        "stars": 2524,
+                        "stars": 2525,
                         "topics": [
                           "bloom",
                           "chat",
@@ -1462,7 +1462,7 @@
                         "open_issues": 0,
                         "owner": "wenge-research",
                         "repo": "YAYI2",
-                        "stars": 2796,
+                        "stars": 2797,
                         "topics": [
                           "artificial-intelligence",
                           "chat",
@@ -1498,7 +1498,7 @@
                         "open_issues": 36,
                         "owner": "IEIT-Yuan",
                         "repo": "Yuan-2.0",
-                        "stars": 686,
+                        "stars": 687,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T04:22:18.720Z"
@@ -1671,7 +1671,7 @@
                         "open_issues": 25,
                         "owner": "OpenBMB",
                         "repo": "MiniCPM",
-                        "stars": 11952,
+                        "stars": 11958,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T04:22:18.720Z"
@@ -1929,7 +1929,7 @@
                         "open_issues": 9,
                         "owner": "OpenBMB",
                         "repo": "VisCPM",
-                        "stars": 1064,
+                        "stars": 1063,
                         "topics": [
                           "diffusion-models",
                           "large-language-models",
@@ -1959,10 +1959,10 @@
                         "language": "Python",
                         "license": "Apache-2.0",
                         "last_commit": "2026-11-27T14:49:39Z",
-                        "open_issues": 66,
+                        "open_issues": 67,
                         "owner": "OpenBMB",
                         "repo": "MiniCPM-V",
-                        "stars": 27219,
+                        "stars": 27221,
                         "topics": [
                           "minicpm",
                           "minicpm-o",
@@ -1995,7 +1995,7 @@
                         "open_issues": 327,
                         "owner": "QwenLM",
                         "repo": "Qwen-VL",
-                        "stars": 6729,
+                        "stars": 6731,
                         "topics": [
                           "large-language-models",
                           "vision-language-model"
@@ -2026,7 +2026,7 @@
                         "open_issues": 319,
                         "owner": "OpenGVLab",
                         "repo": "InternVL",
-                        "stars": 10173,
+                        "stars": 10177,
                         "topics": [
                           "gpt",
                           "gpt-4o",
@@ -2149,7 +2149,7 @@
                             "open_issues": 28,
                             "owner": "SCIR-HI",
                             "repo": "Huatuo-Llama-Med-Chinese",
-                            "stars": 4999,
+                            "stars": 4998,
                             "topics": [
                               "aidoctor",
                               "bloom",
@@ -2410,7 +2410,7 @@
                             "open_issues": 6,
                             "owner": "shibing624",
                             "repo": "MedicalGPT",
-                            "stars": 5906,
+                            "stars": 5910,
                             "topics": [
                               "chatgpt",
                               "dpo",
@@ -2512,7 +2512,7 @@
                             "open_issues": 16,
                             "owner": "scutcyr",
                             "repo": "SoulChat",
-                            "stars": 776,
+                            "stars": 777,
                             "topics": [
                               "chatbot",
                               "conversational-ai",
@@ -2580,7 +2580,7 @@
                             "open_issues": 16,
                             "owner": "FudanDISC",
                             "repo": "DISC-MedLLM",
-                            "stars": 568,
+                            "stars": 569,
                             "topics": []
                           },
                           "first_seen": "2026-08-28T04:22:18.720Z"
@@ -2894,7 +2894,7 @@
                             "open_issues": 66,
                             "owner": "PKU-YuanGroup",
                             "repo": "ChatLaw",
-                            "stars": 7639,
+                            "stars": 7641,
                             "topics": []
                           },
                           "first_seen": "2026-08-28T04:22:18.720Z"
@@ -2950,7 +2950,7 @@
                             "open_issues": 15,
                             "owner": "zhihaiLLM",
                             "repo": "wisdomInterrogatory",
-                            "stars": 553,
+                            "stars": 554,
                             "topics": []
                           },
                           "first_seen": "2026-08-28T04:22:18.720Z"
@@ -3151,7 +3151,7 @@
                             "open_issues": 49,
                             "owner": "AI4Finance-Foundation",
                             "repo": "FinGPT",
-                            "stars": 21748,
+                            "stars": 21753,
                             "topics": [
                               "chatgpt",
                               "finance",
@@ -3592,10 +3592,10 @@
                             "language": "Python",
                             "license": "Apache-2.0",
                             "last_commit": "2026-11-27T14:49:39Z",
-                            "open_issues": 66,
+                            "open_issues": 67,
                             "owner": "OpenBMB",
                             "repo": "MiniCPM-V",
-                            "stars": 27219,
+                            "stars": 27221,
                             "topics": [
                               "minicpm",
                               "minicpm-o",
@@ -3661,7 +3661,7 @@
                         "open_issues": 21,
                         "owner": "chatchat-space",
                         "repo": "Langchain-Chatchat",
-                        "stars": 38711,
+                        "stars": 38715,
                         "topics": [
                           "chatbot",
                           "chatchat",
@@ -3806,7 +3806,7 @@
                         "open_issues": 39,
                         "owner": "InternLM",
                         "repo": "lagent",
-                        "stars": 2279,
+                        "stars": 2280,
                         "topics": [
                           "agent",
                           "gpt",
@@ -3839,7 +3839,7 @@
                         "open_issues": 10,
                         "owner": "melih-unsal",
                         "repo": "DemoGPT",
-                        "stars": 1905,
+                        "stars": 1906,
                         "topics": [
                           "agent",
                           "agents",
@@ -3884,10 +3884,10 @@
                         "language": "Python",
                         "license": "Apache-2.0",
                         "last_commit": "2026-11-06T07:37:13Z",
-                        "open_issues": 143,
+                        "open_issues": 145,
                         "owner": "OpenBMB",
                         "repo": "ChatDev",
-                        "stars": 34913,
+                        "stars": 34915,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T04:22:18.720Z"
@@ -4010,7 +4010,7 @@
                         "open_issues": 87,
                         "owner": "OptimalScale",
                         "repo": "LMFlow",
-                        "stars": 8482,
+                        "stars": 8483,
                         "topics": [
                           "chatgpt",
                           "deep-learning",
@@ -4042,11 +4042,11 @@
                         "id": 640177564,
                         "language": "C++",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-12-01T07:06:40Z",
+                        "last_commit": "2026-12-02T12:08:35Z",
                         "open_issues": 367,
                         "owner": "ztxz16",
                         "repo": "fastllm",
-                        "stars": 5134,
+                        "stars": 5136,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T04:22:18.720Z"
@@ -4099,10 +4099,10 @@
                         "language": "Python",
                         "license": "GPL-3.0",
                         "last_commit": "2026-01-25T12:33:10Z",
-                        "open_issues": 331,
+                        "open_issues": 332,
                         "owner": "binary-husky",
                         "repo": "gpt_academic",
-                        "stars": 71746,
+                        "stars": 71747,
                         "topics": [
                           "academic",
                           "chatglm-6b",
@@ -4136,7 +4136,7 @@
                         "open_issues": 236,
                         "owner": "ai-shifu",
                         "repo": "ChatALL",
-                        "stars": 16500,
+                        "stars": 16501,
                         "topics": [
                           "bingchat",
                           "chatbot",
@@ -4353,7 +4353,7 @@
                         "language": "TypeScript",
                         "license": "MIT",
                         "last_commit": "2026-07-06T12:02:53Z",
-                        "open_issues": 24,
+                        "open_issues": 25,
                         "owner": "memfreeme",
                         "repo": "memfree",
                         "stars": 1514,
@@ -4413,7 +4413,7 @@
                         "open_issues": 22,
                         "owner": "esbatmop",
                         "repo": "MNBVC",
-                        "stars": 4318,
+                        "stars": 4319,
                         "topics": [
                           "chinese",
                           "chinese-language",
@@ -4734,7 +4734,7 @@
                         "open_issues": 6,
                         "owner": "Toyhom",
                         "repo": "Chinese-medical-dialogue-data",
-                        "stars": 1786,
+                        "stars": 1787,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T04:22:18.720Z"
@@ -4994,11 +4994,11 @@
                     "id": 235860204,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T05:23:55Z",
-                    "open_issues": 1596,
+                    "last_commit": "2026-12-02T05:26:57Z",
+                    "open_issues": 1599,
                     "owner": "deepspeedai",
                     "repo": "DeepSpeed",
-                    "stars": 43382,
+                    "stars": 43383,
                     "topics": [
                       "billion-parameters",
                       "compression",
@@ -5036,11 +5036,11 @@
                     "id": 646410686,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T06:26:36Z",
-                    "open_issues": 1280,
+                    "last_commit": "2026-12-01T09:58:55Z",
+                    "open_issues": 1286,
                     "owner": "hiyouga",
                     "repo": "LlamaFactory",
-                    "stars": 76339,
+                    "stars": 76358,
                     "topics": [
                       "agent",
                       "ai",
@@ -5178,11 +5178,11 @@
                     "id": 599547518,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T09:21:24Z",
-                    "open_issues": 11502,
+                    "last_commit": "2026-12-02T15:49:43Z",
+                    "open_issues": 11641,
                     "owner": "vllm-project",
                     "repo": "vllm",
-                    "stars": 97942,
+                    "stars": 98040,
                     "topics": [
                       "amd",
                       "blackwell",
@@ -5231,7 +5231,7 @@
                     "open_issues": 210,
                     "owner": "deepspeedai",
                     "repo": "DeepSpeed-MII",
-                    "stars": 2114,
+                    "stars": 2113,
                     "topics": [
                       "deep-learning",
                       "inference",
@@ -5263,7 +5263,7 @@
                     "open_issues": 324,
                     "owner": "huggingface",
                     "repo": "text-generation-inference",
-                    "stars": 10875,
+                    "stars": 10876,
                     "topics": [
                       "bloom",
                       "deep-learning",
@@ -5297,11 +5297,11 @@
                     "id": 210299376,
                     "language": "C++",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T07:34:25Z",
+                    "last_commit": "2026-12-02T08:20:41Z",
                     "open_issues": 278,
                     "owner": "OpenNMT",
                     "repo": "CTranslate2",
-                    "stars": 4774,
+                    "stars": 4777,
                     "topics": [
                       "avx",
                       "avx2",
@@ -5350,7 +5350,7 @@
                     "open_issues": 26,
                     "owner": "bentoml",
                     "repo": "OpenLLM",
-                    "stars": 12617,
+                    "stars": 12621,
                     "topics": [
                       "bentoml",
                       "fine-tuning",
@@ -5393,11 +5393,11 @@
                     "id": 181436799,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T05:01:45Z",
-                    "open_issues": 124,
+                    "last_commit": "2026-12-02T13:46:31Z",
+                    "open_issues": 127,
                     "owner": "alibaba",
                     "repo": "MNN",
-                    "stars": 16667,
+                    "stars": 16690,
                     "topics": [
                       "arm",
                       "convolution",
@@ -5437,7 +5437,7 @@
                     "open_issues": 371,
                     "owner": "mlc-ai",
                     "repo": "mlc-llm",
-                    "stars": 23462,
+                    "stars": 23489,
                     "topics": [
                       "language-model",
                       "llm",
@@ -5466,11 +5466,11 @@
                     "id": 669420857,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T09:19:23Z",
-                    "open_issues": 180,
+                    "last_commit": "2026-12-02T14:04:46Z",
+                    "open_issues": 170,
                     "owner": "ModelTC",
                     "repo": "LightLLM",
-                    "stars": 4380,
+                    "stars": 4379,
                     "topics": [
                       "deep-learning",
                       "gpt",
@@ -5530,11 +5530,11 @@
                     "id": 654122609,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-01T08:39:13Z",
-                    "open_issues": 695,
+                    "last_commit": "2026-12-02T15:42:26Z",
+                    "open_issues": 697,
                     "owner": "InternLM",
                     "repo": "lmdeploy",
-                    "stars": 8164,
+                    "stars": 8167,
                     "topics": [
                       "codellama",
                       "cuda-kernels",
@@ -5634,10 +5634,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-12-01T04:59:04Z",
-                    "open_issues": 350,
+                    "open_issues": 352,
                     "owner": "open-compass",
                     "repo": "opencompass",
-                    "stars": 7659,
+                    "stars": 7664,
                     "topics": [
                       "benchmark",
                       "evaluation",
@@ -5872,7 +5872,7 @@
                     "open_issues": 1,
                     "owner": "thu-coai",
                     "repo": "Safety-Prompts",
-                    "stars": 1233,
+                    "stars": 1235,
                     "topics": [
                       "attack-defense",
                       "chatgpt",
@@ -6006,7 +6006,7 @@
                         "open_issues": 16,
                         "owner": "Mooler0410",
                         "repo": "LLMsPracticalGuide",
-                        "stars": 10216,
+                        "stars": 10217,
                         "topics": [
                           "large-language-models",
                           "natural-language-processing",
@@ -6046,7 +6046,7 @@
                         "open_issues": 12,
                         "owner": "datawhalechina",
                         "repo": "llm-cookbook",
-                        "stars": 24958,
+                        "stars": 24963,
                         "topics": [
                           "cookbook",
                           "llm"
@@ -6080,11 +6080,11 @@
                         "id": 468576060,
                         "language": "Jupyter Notebook",
                         "license": "MIT",
-                        "last_commit": "2026-12-01T06:36:35Z",
-                        "open_issues": 382,
+                        "last_commit": "2026-12-01T19:19:23Z",
+                        "open_issues": 380,
                         "owner": "openai",
                         "repo": "openai-cookbook",
-                        "stars": 77583,
+                        "stars": 77605,
                         "topics": [
                           "chatgpt",
                           "gpt-4",
@@ -6186,7 +6186,7 @@
                         "open_issues": 20,
                         "owner": "liguodongiot",
                         "repo": "llm-action",
-                        "stars": 25309,
+                        "stars": 25318,
                         "topics": [
                           "llm",
                           "llm-inference",
@@ -6293,11 +6293,11 @@
                         "id": 622424201,
                         "language": "Python",
                         "license": "CC-BY-4.0",
-                        "last_commit": "2026-11-29T09:48:05Z",
-                        "open_issues": 121,
+                        "last_commit": "2026-12-02T12:25:24Z",
+                        "open_issues": 31,
                         "owner": "ikaijua",
                         "repo": "Awesome-AITools",
-                        "stars": 6395,
+                        "stars": 6401,
                         "topics": [
                           "agent-skills",
                           "agents",
@@ -6384,7 +6384,7 @@
                         "open_issues": 8,
                         "owner": "nichtdax",
                         "repo": "awesome-totally-open-chatgpt",
-                        "stars": 4820,
+                        "stars": 4821,
                         "topics": [
                           "alternative",
                           "awesome",
@@ -6416,10 +6416,10 @@
                         "language": null,
                         "license": "CC0-1.0",
                         "last_commit": "2025-07-31T02:38:24Z",
-                        "open_issues": 516,
+                        "open_issues": 461,
                         "owner": "Hannibal046",
                         "repo": "Awesome-LLM",
-                        "stars": 27530,
+                        "stars": 27533,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T04:22:18.720Z"
@@ -6444,10 +6444,10 @@
                         "language": null,
                         "license": null,
                         "last_commit": "2026-11-16T00:40:49Z",
-                        "open_issues": 1,
+                        "open_issues": 2,
                         "owner": "DSXiangLi",
                         "repo": "DecryptPrompt",
-                        "stars": 3452,
+                        "stars": 3453,
                         "topics": [
                           "aigc",
                           "chain-of-thought",
@@ -6490,7 +6490,7 @@
                         "open_issues": 5,
                         "owner": "lonePatient",
                         "repo": "awesome-pretrained-chinese-nlp-models",
-                        "stars": 5618,
+                        "stars": 5617,
                         "topics": [
                           "bert",
                           "chinese",
@@ -6609,7 +6609,7 @@
                         "open_issues": 17,
                         "owner": "wgwang",
                         "repo": "awesome-LLMs-In-China",
-                        "stars": 6486,
+                        "stars": 6485,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T04:22:18.720Z"
@@ -6674,10 +6674,10 @@
                         "language": "Python",
                         "license": "MIT",
                         "last_commit": "2025-06-23T12:16:37Z",
-                        "open_issues": 131,
+                        "open_issues": 130,
                         "owner": "LiLittleCat",
                         "repo": "awesome-free-chatgpt",
-                        "stars": 21396,
+                        "stars": 21397,
                         "topics": [
                           "awesome",
                           "awesome-list",
@@ -6742,11 +6742,11 @@
                         "id": 1233573842,
                         "language": null,
                         "license": "CC0-1.0",
-                        "last_commit": "2026-11-30T23:11:52Z",
-                        "open_issues": 96,
+                        "last_commit": "2026-12-01T17:12:35Z",
+                        "open_issues": 92,
                         "owner": "nowork-studio",
                         "repo": "awesome-ai-startups",
-                        "stars": 167,
+                        "stars": 174,
                         "topics": [
                           "ai-agents",
                           "ai-tools",
@@ -6781,7 +6781,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:22:40.569Z",
+    "last_updated": "2026-12-02T16:05:17.130Z",
     "original_repository_info": {
       "archived": false,
       "description": "整理开源的中文大语言模型，以规模较小、可私有化部署、训练成本较低的模型为主，包括底座模型，垂直领域微调及应用，数据集与教程等。",
@@ -6793,7 +6793,7 @@
       "open_issues": 41,
       "owner": "AiHubCN",
       "repo": "Awesome-Chinese-LLM",
-      "stars": 22785,
+      "stars": 22789,
       "topics": [
         "awesome-lists",
         "chatglm",

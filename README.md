@@ -84,19 +84,19 @@
 #### 1.1 文本LLM模型
 
 * ChatGLM：
-  * 地址：<https://github.com/THUDM/ChatGLM-6B> ⭐ 40,823 | 🐛 608 | 🌐 Python | 📅 2024-06-27
+  * 地址：<https://github.com/THUDM/ChatGLM-6B> ⭐ 40,781 | 🐛 608 | 🌐 Python | 📅 2024-06-27
     ![](https://img.shields.io/github/stars/THUDM/ChatGLM-6B.svg)
   * 简介：中文领域效果最好的开源底座模型之一，针对中文问答和对话进行了优化。经过约 1T 标识符的中英双语训练，辅以监督微调、反馈自助、人类反馈强化学习等技术的加持
 * ChatGLM2-6B
-  * 地址：<https://github.com/THUDM/ChatGLM2-6B> ⭐ 15,471 | 🐛 449 | 🌐 Python | 📅 2024-06-27
+  * 地址：<https://github.com/THUDM/ChatGLM2-6B> ⭐ 15,448 | 🐛 450 | 🌐 Python | 📅 2024-06-27
     ![](https://img.shields.io/github/stars/THUDM/ChatGLM2-6B.svg)
   * 简介：基于开源中英双语对话模型 ChatGLM-6B 的第二代版本，在保留了初代模型对话流畅、部署门槛较低等众多优秀特性的基础之上，引入了GLM 的混合目标函数，经过了 1.4T 中英标识符的预训练与人类偏好对齐训练；基座模型的上下文长度扩展到了 32K，并在对话阶段使用 8K 的上下文长度训练；基于 Multi-Query Attention 技术实现更高效的推理速度和更低的显存占用；允许商业使用。
 * ChatGLM3-6B
-  * 地址：<https://github.com/THUDM/ChatGLM3> ⭐ 13,625 | 🐛 37 | 🌐 Python | 📅 2025-01-13
+  * 地址：<https://github.com/THUDM/ChatGLM3> ⭐ 13,604 | 🐛 39 | 🌐 Python | 📅 2025-01-13
     ![](https://img.shields.io/github/stars/THUDM/ChatGLM3.svg)
   * 简介：ChatGLM3-6B 是 ChatGLM3 系列中的开源模型，在保留了前两代模型对话流畅、部署门槛低等众多优秀特性的基础上，ChatGLM3-6B 引入了如下特性：更强大的基础模型： ChatGLM3-6B 的基础模型 ChatGLM3-6B-Base 采用了更多样的训练数据、更充分的训练步数和更合理的训练策略；更完整的功能支持： ChatGLM3-6B 采用了全新设计的 Prompt 格式，除正常的多轮对话外。同时原生支持工具调用（Function Call）、代码执行（Code Interpreter）和 Agent 任务等复杂场景；更全面的开源序列： 除了对话模型 ChatGLM3-6B 外，还开源了基础模型 ChatGLM3-6B-Base、长文本对话模型 ChatGLM3-6B-32K。以上所有权重对学术研究完全开放，在填写问卷进行登记后亦允许免费商业使用。
 * GLM-4
-  * 地址：<https://github.com/THUDM/GLM-4> ⭐ 7,081 | 🐛 47 | 🌐 Python | 📅 2026-08-05
+  * 地址：<https://github.com/THUDM/GLM-4> ⭐ 7,079 | 🐛 48 | 🌐 Python | 📅 2026-08-05
     ![](https://img.shields.io/github/stars/THUDM/GLM-4.svg)
   * 简介：GLM-4-9B 是智谱 AI 推出的最新一代预训练模型 GLM-4 系列中的开源版本。 在语义、数学、推理、代码和知识等多方面的数据集测评中， **GLM-4-9B** 及其人类偏好对齐的版本 **GLM-4-9B-Chat** 均表现出超越 Llama-3-8B 的卓越性能。除了能进行多轮对话，GLM-4-9B-Chat 还具备网页浏览、代码执行、自定义工具调用（Function Call）和长文本推理（支持最大 128K 上下文）等高级功能。本代模型增加了多语言支持，支持包括日语，韩语，德语在内的 26 种语言。我们还推出了支持 1M 上下文长度（约 200 万中文字符）的 **GLM-4-9B-Chat-1M** 模型和基于 GLM-4-9B 的多模态模型 GLM-4V-9B。**GLM-4V-9B** 具备 1120 \* 1120 高分辨率下的中英双语多轮对话能力，在中英文综合能力、感知推理、文字识别、图表理解等多方面多模态评测中，GLM-4V-9B 表现出超越 GPT-4-turbo-2024-04-09、Gemini 1.0 Pro、Qwen-VL-Max 和 Claude 3 Opus 的卓越性能。
 * Qwen/Qwen1.5/Qwen2/Qwen2.5/Qwen-3
@@ -104,27 +104,27 @@
     ![](https://img.shields.io/github/stars/QwenLM/Qwen.svg)
   * 简介：通义千问是阿里云研发的通义千问大模型系列。其中，Qwen-3是阿里云通义实验室推出的Qwen系列最新一代通用大模型的开源版本，涵盖了多种不同参数规模的模型，包括17亿（1.7B）、40亿（4B）、80亿（8B）、140亿（14B）、320亿（32B）、300亿（30B）和2350亿（235B）等版本。这些模型均包含基础模型Qwen和对话模型，适用于多种应用场景。其数据集包含文本、代码等多种类型，覆盖通用领域和专业领域，支持32K的上下文长度，并针对插件调用相关对齐数据进行了特定优化。当前模型能够有效调用插件并升级为Agent，支持MCP调用。
 * InternLM
-  * 地址：<https://github.com/InternLM/InternLM-techreport> ⭐ 893 | 🐛 6 | 📅 2023-06-07
+  * 地址：<https://github.com/InternLM/InternLM-techreport> ⭐ 891 | 🐛 6 | 📅 2023-06-07
     ![](https://img.shields.io/github/stars/InternLM/InternLM-techreport.svg)
   * 简介：商汤科技、上海AI实验室联合香港中文大学、复旦大学和上海交通大学发布千亿级参数大语言模型“书生·浦语”（InternLM）。据悉，“书生·浦语”具有1040亿参数，基于“包含1.6万亿token的多语种高质量数据集”训练而成。
 * InternLM2
-  * 地址：<https://github.com/InternLM/InternLM> ⭐ 7,278 | 🐛 8 | 🌐 Python | 📅 2025-10-30
+  * 地址：<https://github.com/InternLM/InternLM> ⭐ 7,275 | 🐛 10 | 🌐 Python | 📅 2025-10-30
     ![](https://img.shields.io/github/stars/InternLM/InternLM.svg)
   * 简介：商汤科技、上海AI实验室联合香港中文大学、复旦大学和上海交通大学发布千亿级参数大语言模型“书生·浦语”（InternLM2）。InternLM2 在数理、代码、对话、创作等各方面能力都获得了长足进步，综合性能达到开源模型的领先水平。InternLM2 包含两种模型规格：7B 和 20B。7B 为轻量级的研究和应用提供了一个轻便但性能不俗的模型，20B 模型的综合性能更为强劲，可以有效支持更加复杂的实用场景。
 * DeepSeek-V2
-  * 地址：<https://github.com/deepseek-ai/DeepSeek-V2> ⭐ 5,055 | 🐛 92 | 📅 2024-09-25
+  * 地址：<https://github.com/deepseek-ai/DeepSeek-V2> ⭐ 5,052 | 🐛 92 | 📅 2024-09-25
     ![](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-V2.svg)
   * 简介：DeepSeek-V2：强大、经济、高效的专家混合语言模型
 * Baichuan-7B
-  * 地址：<https://github.com/baichuan-inc/Baichuan-7B> ⭐ 5,645 | 🐛 88 | 🌐 Python | 📅 2024-07-18
+  * 地址：<https://github.com/baichuan-inc/Baichuan-7B> ⭐ 5,639 | 🐛 89 | 🌐 Python | 📅 2024-07-18
     ![](https://img.shields.io/github/stars/baichuan-inc/baichuan-7B.svg)
   * 简介：由百川智能开发的一个开源可商用的大规模预训练语言模型。基于Transformer结构，在大约1.2万亿tokens上训练的70亿参数模型，支持中英双语，上下文窗口长度为4096。在标准的中文和英文权威benchmark（C-EVAL/MMLU）上均取得同尺寸最好的效果。
 * Baichuan-13B
-  * 地址：<https://github.com/baichuan-inc/baichuan-13B> ⭐ 2,914 | 🐛 96 | 🌐 Python | 📅 2023-09-06
+  * 地址：<https://github.com/baichuan-inc/baichuan-13B> ⭐ 2,910 | 🐛 96 | 🌐 Python | 📅 2023-09-06
     ![](https://img.shields.io/github/stars/baichuan-inc/baichuan-13B.svg)
   * 简介：Baichuan-13B 是由百川智能继 Baichuan-7B 之后开发的包含 130 亿参数的开源可商用的大规模语言模型，在权威的中文和英文 benchmark 上均取得同尺寸最好的效果。该项目发布包含有预训练 (Baichuan-13B-Base) 和对齐 (Baichuan-13B-Chat) 两个版本。
 * Baichuan2
-  * 地址：<https://github.com/baichuan-inc/Baichuan2> ⭐ 4,067 | 🐛 282 | 🌐 Python | 📅 2024-11-08
+  * 地址：<https://github.com/baichuan-inc/Baichuan2> ⭐ 4,058 | 🐛 283 | 🌐 Python | 📅 2024-11-08
     ![](https://img.shields.io/github/stars/baichuan-inc/Baichuan2.svg)
   * 简介：由百川智能推出的新一代开源大语言模型，采用 2.6 万亿 Tokens 的高质量语料训练，在多个权威的中文、英文和多语言的通用、领域 benchmark上取得同尺寸最佳的效果，发布包含有7B、13B的Base和经过PPO训练的Chat版本，并提供了Chat版本的4bits量化。
 * XVERSE-7B
@@ -132,7 +132,7 @@
     ![](https://img.shields.io/github/stars/xverse-ai/XVERSE-7B.svg)
   * 简介：由深圳元象科技自主研发的支持多语言的大语言模型，支持 8K 的上下文长度（Context Length），使用 2.6 万亿 token 的高质量、多样化的数据对模型进行充分训练，支持中、英、俄、西等 40 多种语言。并包含GGUF、GPTQ量化版本的模型，支持在llama.cpp、vLLM在MacOS/Linux/Windows系统上推理。
 * XVERSE-13B
-  * 地址：<https://github.com/xverse-ai/XVERSE-13B> ⭐ 641 | 🐛 3 | 🌐 Python | 📅 2024-04-09
+  * 地址：<https://github.com/xverse-ai/XVERSE-13B> ⭐ 639 | 🐛 3 | 🌐 Python | 📅 2024-04-09
     ![](https://img.shields.io/github/stars/xverse-ai/XVERSE-13B.svg)
   * 简介：由深圳元象科技自主研发的支持多语言的大语言模型，支持 8K 的上下文长度（Context Length），使用 3.2 万亿 token 的高质量、多样化的数据对模型进行充分训练，支持中、英、俄、西等 40 多种语言。包含长序列对话模型 XVERSE-13B-256K ，该版本模型最大支持 256K 的上下文窗口长度，约 25w 字的输入内容，可以协助进行文献总结、报告分析等任务。并包含GGUF、GPTQ量化版本的模型，支持在llama.cpp、vLLM在MacOS/Linux/Windows系统上推理。
 * XVERSE-65B
@@ -144,35 +144,35 @@
     ![](https://img.shields.io/github/stars/xverse-ai/XVERSE-MoE-A4.2B.svg)
   * 简介：由深圳元象科技自主研发的支持多语言的大语言模型（Large Language Model），使用混合专家模型（MoE，Mixture-of-experts）架构，模型的总参数规模为 258 亿，实际激活的参数量为 42 亿，支持 8K 的上下文长度（Context Length），使用 3.2 万亿 token 的高质量、多样化的数据对模型进行充分训练，支持中、英、俄、西等 40 多种语言。
 * Skywork
-  * 地址：<https://github.com/SkyworkAI/Skywork> ⭐ 1,497 | 🐛 18 | 🌐 Python | 📅 2025-03-07
+  * 地址：<https://github.com/SkyworkAI/Skywork> ⭐ 1,496 | 🐛 18 | 🌐 Python | 📅 2025-03-07
     ![](https://img.shields.io/github/stars/SkyworkAI/Skywork.svg)
   * 简介：该项目开源了天工系列模型，该系列模型在3.2TB高质量多语言和代码数据上进行预训练，开源了包括模型参数，训练数据，评估数据，评估方法。具体包括Skywork-13B-Base模型、Skywork-13B-Chat模型、Skywork-13B-Math模型和Skywork-13B-MM模型，以及每个模型的量化版模型，以支持用户在消费级显卡进行部署和推理。
 * Yi
-  * 地址：<https://github.com/01-ai/Yi> ⭐ 7,825 | 🐛 32 | 🌐 Jupyter Notebook | 📅 2024-11-27
+  * 地址：<https://github.com/01-ai/Yi> ⭐ 7,819 | 🐛 35 | 🌐 Jupyter Notebook | 📅 2024-11-27
     ![](https://img.shields.io/github/stars/01-ai/Yi.svg)
   * 简介：该项目开源了Yi-6B和Yi-34B等模型，该系列模型最长可支持200K的超长上下文窗口版本，可以处理约40万汉字超长文本输入，理解超过1000页的PDF文档。
 * Chinese-LLaMA-Alpaca：
-  * 地址：<https://github.com/ymcui/Chinese-LLaMA-Alpaca> ⭐ 18,916 | 🐛 5 | 🌐 Python | 📅 2026-04-19
+  * 地址：<https://github.com/ymcui/Chinese-LLaMA-Alpaca> ⭐ 18,907 | 🐛 5 | 🌐 Python | 📅 2026-04-19
     ![](https://img.shields.io/github/stars/ymcui/Chinese-LLaMA-Alpaca.svg)
   * 简介：中文LLaMA\&Alpaca大语言模型+本地CPU/GPU部署，在原版LLaMA的基础上扩充了中文词表并使用了中文数据进行二次预训练
 * Chinese-LLaMA-Alpaca-2：
-  * 地址：<https://github.com/ymcui/Chinese-LLaMA-Alpaca-2> ⭐ 7,101 | 🐛 6 | 🌐 Python | 📅 2026-04-19
+  * 地址：<https://github.com/ymcui/Chinese-LLaMA-Alpaca-2> ⭐ 7,092 | 🐛 6 | 🌐 Python | 📅 2026-04-19
     ![](https://img.shields.io/github/stars/ymcui/Chinese-LLaMA-Alpaca-2.svg)
   * 简介：该项目将发布中文LLaMA-2 & Alpaca-2大语言模型，基于可商用的LLaMA-2进行二次开发。
 * Chinese-LlaMA2：
-  * 地址：<https://github.com/michael-wzhu/Chinese-LlaMA2> ⭐ 731 | 🐛 5 | 🌐 Python | 📅 2023-08-10
+  * 地址：<https://github.com/michael-wzhu/Chinese-LlaMA2> ⭐ 728 | 🐛 5 | 🌐 Python | 📅 2023-08-10
     ![](https://img.shields.io/github/stars/michael-wzhu/Chinese-LlaMA2.svg)
   * 简介：该项目基于可商用的LLaMA-2进行二次开发决定在次开展Llama 2的中文汉化工作，包括Chinese-LlaMA2: 对Llama 2进行中文预训练；第一步：先在42G中文预料上进行训练；后续将会加大训练规模；Chinese-LlaMA2-chat: 对Chinese-LlaMA2进行指令微调和多轮对话微调，以适应各种应用场景和多轮对话交互。同时我们也考虑更为快速的中文适配方案：Chinese-LlaMA2-sft-v0: 采用现有的开源中文指令微调或者是对话数据，对LlaMA-2进行直接微调 (将于近期开源)。
 * Llama2-Chinese：
-  * 地址：<https://github.com/FlagAlpha/Llama2-Chinese> ⭐ 14,754 | 🐛 196 | 🌐 Python | 📅 2025-04-06
+  * 地址：<https://github.com/FlagAlpha/Llama2-Chinese> ⭐ 14,732 | 🐛 196 | 🌐 Python | 📅 2025-04-06
     ![](https://img.shields.io/github/stars/FlagAlpha/Llama2-Chinese.svg)
   * 简介：该项目专注于Llama2模型在中文方面的优化和上层建设，基于大规模中文数据，从预训练开始对Llama2模型进行中文能力的持续迭代升级。
 * OpenChineseLLaMA：
-  * 地址：<https://github.com/OpenLMLab/OpenChineseLLaMA> ⭐ 238 | 🐛 4 | 🌐 Python | 📅 2023-05-30
+  * 地址：<https://github.com/OpenLMLab/OpenChineseLLaMA> ⭐ 237 | 🐛 4 | 🌐 Python | 📅 2023-05-30
     ![](https://img.shields.io/github/stars/OpenLMLab/OpenChineseLLaMA.svg)
   * 简介：基于 LLaMA-7B 经过中文数据集增量预训练产生的中文大语言模型基座，对比原版 LLaMA，该模型在中文理解能力和生成能力方面均获得较大提升，在众多下游任务中均取得了突出的成绩。
 * BELLE：
-  * 地址：<https://github.com/LianjiaTech/BELLE> ⭐ 8,255 | 🐛 105 | 🌐 HTML | 📅 2024-10-16
+  * 地址：<https://github.com/LianjiaTech/BELLE> ⭐ 8,237 | 🐛 105 | 🌐 HTML | 📅 2024-10-16
     ![](https://img.shields.io/github/stars/LianjiaTech/BELLE.svg)
   * 简介：开源了基于BLOOMZ和LLaMA优化后的一系列模型，同时包括训练数据、相关模型、训练代码、应用场景等，也会持续评估不同训练数据、训练算法等对模型表现的影响。
 * Panda：
@@ -180,7 +180,7 @@
     ![](https://img.shields.io/github/stars/dandelionsllm/pandallm.svg)
   * 简介：开源了基于LLaMA-7B, -13B, -33B, -65B 进行中文领域上的持续预训练的语言模型, 使用了接近 15M 条数据进行二次预训练。
 * Robin (罗宾):
-  * 地址：<https://github.com/OptimalScale/LMFlow> ⭐ 8,483 | 🐛 87 | 🌐 Python | 📅 2026-08-10
+  * 地址：<https://github.com/OptimalScale/LMFlow> ⭐ 8,473 | 🐛 88 | 🌐 Python | 📅 2026-08-10
     ![](https://img.shields.io/github/stars/OptimalScale/LMFlow.svg)
   * 简介：Robin (罗宾)是香港科技大学LMFlow团队开发的中英双语大语言模型。仅使用180K条数据微调得到的Robin第二代模型，在Huggingface榜单上达到了第一名的成绩。LMFlow支持用户快速训练个性化模型，仅需单张3090和5个小时即可微调70亿参数定制化模型。
 * Fengshenbang-LM：
@@ -192,7 +192,7 @@
     ![](https://img.shields.io/github/stars/Neutralzz/BiLLa.svg)
   * 简介：该项目开源了推理能力增强的中英双语LLaMA模型。模型的主要特性有：较大提升LLaMA的中文理解能力，并尽可能减少对原始LLaMA英文能力的损伤；训练过程增加较多的任务型数据，利用ChatGPT生成解析，强化模型理解任务求解逻辑；全量参数更新，追求更好的生成效果。
 * Moss：
-  * 地址：<https://github.com/OpenLMLab/MOSS> ⭐ 12,391 | 🐛 244 | 🌐 Python | 📅 2026-09-06
+  * 地址：<https://github.com/OpenLMLab/MOSS> ⭐ 12,414 | 🐛 247 | 🌐 Python | 📅 2026-09-06
     ![](https://img.shields.io/github/stars/OpenLMLab/MOSS.svg)
   * 简介：支持中英双语和多种插件的开源对话语言模型，MOSS基座语言模型在约七千亿中英文以及代码单词上预训练得到，后续经过对话指令微调、插件增强学习和人类偏好训练具备多轮对话能力及使用多种插件的能力。
 * Luotuo-Chinese-LLM：
@@ -200,19 +200,19 @@
     ![](https://img.shields.io/github/stars/LC1332/Luotuo-Chinese-LLM.svg)
   * 简介：囊括了一系列中文大语言模型开源项目，包含了一系列基于已有开源模型（ChatGLM, MOSS, LLaMA）进行二次微调的语言模型，指令微调数据集等。
 * Linly：
-  * 地址：<https://github.com/CVI-SZU/Linly> ⭐ 3,035 | 🐛 109 | 🌐 Python | 📅 2024-04-14
+  * 地址：<https://github.com/CVI-SZU/Linly> ⭐ 3,029 | 🐛 109 | 🌐 Python | 📅 2024-04-14
     ![](https://img.shields.io/github/stars/CVI-SZU/Linly.svg)
   * 简介：提供中文对话模型 Linly-ChatFlow 、中文基础模型 Linly-Chinese-LLaMA 及其训练数据。 中文基础模型以 LLaMA 为底座，利用中文和中英平行增量预训练。项目汇总了目前公开的多语言指令数据，对中文模型进行了大规模指令跟随训练，实现了 Linly-ChatFlow 对话模型。
 * Firefly：
-  * 地址：<https://github.com/yangjianxin1/Firefly> ⭐ 6,639 | 🐛 211 | 🌐 Python | 📅 2024-10-24
+  * 地址：<https://github.com/yangjianxin1/Firefly> ⭐ 6,634 | 🐛 211 | 🌐 Python | 📅 2024-10-24
     ![](https://img.shields.io/github/stars/yangjianxin1/Firefly.svg)
   * 简介：Firefly(流萤) 是一个开源的中文大语言模型项目，开源包括数据、微调代码、多个基于Bloom、baichuan等微调好的模型等；支持全量参数指令微调、QLoRA低成本高效指令微调、LoRA指令微调；支持绝大部分主流的开源大模型，如百川baichuan、Ziya、Bloom、LLaMA等。持lora与base model进行权重合并，推理更便捷。
 * ChatYuan
-  * 地址：<https://github.com/clue-ai/ChatYuan> ⭐ 1,859 | 🐛 30 | 🌐 Python | 📅 2023-06-16
+  * 地址：<https://github.com/clue-ai/ChatYuan> ⭐ 1,857 | 🐛 30 | 🌐 Python | 📅 2023-06-16
     ![](https://img.shields.io/github/stars/clue-ai/ChatYuan.svg)
   * 简介：元语智能发布的一系列支持中英双语的功能型对话语言大模型，在微调数据、人类反馈强化学习、思维链等方面进行了优化。
 * ChatRWKV：
-  * 地址：<https://github.com/BlinkDL/ChatRWKV> ⭐ 9,476 | 🐛 62 | 🌐 Python | 📅 2026-07-19
+  * 地址：<https://github.com/BlinkDL/ChatRWKV> ⭐ 9,471 | 🐛 63 | 🌐 Python | 📅 2026-07-19
     ![](https://img.shields.io/github/stars/BlinkDL/ChatRWKV.svg)
   * 简介：开源了一系列基于RWKV架构的Chat模型（包括英文和中文），发布了包括Raven，Novel-ChnEng，Novel-Ch与Novel-ChnEng-ChnPro等模型，可以直接闲聊及进行诗歌，小说等创作，包括7B和14B等规模的模型。
 * CPM-Bee
@@ -220,23 +220,23 @@
     ![](https://img.shields.io/github/stars/OpenBMB/CPM-Bee.svg)
   * 简介：一个完全开源、允许商用的百亿参数中英文基座模型。它采用Transformer自回归架构（auto-regressive），在超万亿（trillion）高质量语料上进行预训练，拥有强大的基础能力。开发者和研究者可以在CPM-Bee基座模型的基础上在各类场景进行适配来以创建特定领域的应用模型。
 * TigerBot
-  * 地址：<https://github.com/TigerResearch/TigerBot> ⭐ 2,257 | 🐛 45 | 🌐 Python | 📅 2024-12-28
+  * 地址：<https://github.com/TigerResearch/TigerBot> ⭐ 2,253 | 🐛 45 | 🌐 Python | 📅 2024-12-28
     ![](https://img.shields.io/github/stars/TigerResearch/TigerBot.svg)
   * 简介：一个多语言多任务的大规模语言模型(LLM)，开源了包括模型：TigerBot-7B, TigerBot-7B-base，TigerBot-180B，基本训练和推理代码，100G预训练数据，涵盖金融、法律、百科的领域数据以及API等。
 * Aquila
-  * 地址：<https://github.com/FlagAI-Open/FlagAI/tree/master/examples/Aquila> ⭐ 3,863 | 🐛 2 | 🌐 Python | 📅 2026-11-30
+  * 地址：<https://github.com/FlagAI-Open/FlagAI/tree/master/examples/Aquila> ⭐ 3,859 | 🐛 3 | 🌐 Python | 📅 2026-12-25
     ![](https://img.shields.io/github/stars/FlagAI-Open/FlagAI.svg)
   * 简介：由智源研究院发布，Aquila语言大模型在技术上继承了GPT-3、LLaMA等的架构设计优点，替换了一批更高效的底层算子实现、重新设计实现了中英双语的tokenizer，升级了BMTrain并行训练方法，是在中英文高质量语料基础上从０开始训练的，通过数据质量的控制、多种训练的优化方法，实现在更小的数据集、更短的训练时间，获得比其它开源模型更优的性能。也是首个支持中英双语知识、支持商用许可协议、符合国内数据合规需要的大规模开源语言模型。
 * Aquila2
-  * 地址：<https://github.com/FlagAI-Open/Aquila2> ⭐ 447 | 🐛 2 | 🌐 Python | 📅 2026-11-20
+  * 地址：<https://github.com/FlagAI-Open/Aquila2> ⭐ 447 | 🐛 3 | 🌐 Python | 📅 2026-11-20
     ![](https://img.shields.io/github/stars/FlagAI-Open/Aquila2.svg)
   * 简介：由智源研究院发布，Aquila2 系列，包括基础语言模型 Aquila2-7B，Aquila2-34B 和 Aquila2-70B-Expr ，对话模型 AquilaChat2-7B ，AquilaChat2-34B 和 AquilaChat2-70B-Expr，长文本对话模型AquilaChat2-7B-16k 和 AquilaChat2-34B-16。
 * Anima
-  * 地址：<https://github.com/lyogavin/Anima> ⭐ 38 | 🐛 1 | 📅 2024-08-01
+  * 地址：<https://github.com/lyogavin/Anima> ⭐ 42 | 🐛 1 | 📅 2024-08-01
     ![](https://img.shields.io/github/stars/lyogavin/Anima.svg)
   * 简介：由艾写科技开发的一个开源的基于QLoRA的33B中文大语言模型，该模型基于QLoRA的Guanaco 33B模型使用Chinese-Vicuna项目开放的训练数据集guanaco\_belle\_merge\_v1.0进行finetune训练了10000个step，基于Elo rating tournament评估效果较好。
 * KnowLM
-  * 地址：<https://github.com/zjunlp/KnowLM> ⭐ 1,382 | 🐛 0 | 🌐 Python | 📅 2025-01-11
+  * 地址：<https://github.com/zjunlp/KnowLM> ⭐ 1,387 | 🐛 0 | 🌐 Python | 📅 2025-01-11
     ![](https://img.shields.io/github/stars/zjunlp/KnowLM.svg)
   * 简介：KnowLM项目旨在发布开源大模型框架及相应模型权重以助力减轻知识谬误问题，包括大模型的知识难更新及存在潜在的错误和偏见等。该项目一期发布了基于Llama的抽取大模型智析，使用中英文语料对LLaMA（13B）进行进一步全量预训练，并基于知识图谱转换指令技术对知识抽取任务进行优化。
 * BayLing
@@ -252,7 +252,7 @@
     ![](https://img.shields.io/github/stars/DAMO-NLP-MT/PolyLM.svg)
   * 简介：一个在6400亿个词的数据上从头训练的多语言语言模型，包括两种模型大小(1.7B和13B)。PolyLM覆盖中、英、俄、西、法、葡、德、意、荷、波、阿、土、希伯来、日、韩、泰、越、印尼等语种，特别是对亚洲语种更友好。
 * huozi
-  * 地址：<https://github.com/HIT-SCIR/huozi> ⭐ 392 | 🐛 0 | 🌐 Python | 📅 2024-09-12
+  * 地址：<https://github.com/HIT-SCIR/huozi> ⭐ 393 | 🐛 0 | 🌐 Python | 📅 2024-09-12
     ![](https://img.shields.io/github/stars/HIT-SCIR/huozi.svg)
   * 简介：由哈工大自然语言处理研究所多位老师和学生参与开发的一个开源可商用的大规模预训练语言模型。 该模型基于 Bloom 结构的70 亿参数模型，支持中英双语，上下文窗口长度为 2048，同时还开源了基于RLHF训练的模型以及全人工标注的16.9K中文偏好数据集。
 * YaYi
@@ -264,15 +264,15 @@
     ![](https://img.shields.io/github/stars/wenge-research/YAYI2.svg)
   * 简介：YAYI 2 是中科闻歌研发的新一代开源大语言模型，包括 Base 和 Chat 版本，参数规模为 30B。YAYI2-30B 是基于 Transformer 的大语言模型，采用了超过 2 万亿 Tokens 的高质量、多语言语料进行预训练。针对通用和特定领域的应用场景，我们采用了百万级指令进行微调，同时借助人类反馈强化学习方法，以更好地使模型与人类价值观对齐。本次开源的模型为 YAYI2-30B Base 模型。
 * Yuan-2.0
-  * 地址：<https://github.com/IEIT-Yuan/Yuan-2.0> ⭐ 687 | 🐛 36 | 🌐 Python | 📅 2024-07-11
+  * 地址：<https://github.com/IEIT-Yuan/Yuan-2.0> ⭐ 685 | 🐛 36 | 🌐 Python | 📅 2024-07-11
     ![](https://img.shields.io/github/stars/IEIT-Yuan/Yuan-2.0.svg)
   * 简介：该项目开源了由浪潮信息发布的新一代基础语言大模型，具体开源了全部的3个模型源2.0-102B，源2.0-51B和源2.0-2B。并且提供了预训练，微调，推理服务的相关脚本。源2.0是在源1.0的基础上，利用更多样的高质量预训练数据和指令微调数据集，令模型在语义、数学、推理、代码、知识等不同方面具备更强的理解能力。
 * Chinese-Mixtral-8x7B
-  * 地址：<https://github.com/HIT-SCIR/Chinese-Mixtral-8x7B> ⭐ 651 | 🐛 0 | 🌐 Python | 📅 2024-08-17
+  * 地址：<https://github.com/HIT-SCIR/Chinese-Mixtral-8x7B> ⭐ 650 | 🐛 0 | 🌐 Python | 📅 2024-08-17
     ![](https://img.shields.io/github/stars/HIT-SCIR/Chinese-Mixtral-8x7B)
   * 简介：该项目基于Mixtral-8x7B稀疏混合专家模型进行了中文扩词表增量预训练，开源了Chinese-Mixtral-8x7B扩词表模型以及训练代码。该模型的的中文编解码效率较原模型显著提高。同时通过在大规模开源语料上进行的增量预训练，该模型具备了强大的中文生成和理解能力。
 * BlueLM
-  * 地址：<https://github.com/vivo-ai-lab/BlueLM> ⭐ 946 | 🐛 19 | 🌐 Python | 📅 2024-12-30
+  * 地址：<https://github.com/vivo-ai-lab/BlueLM> ⭐ 945 | 🐛 19 | 🌐 Python | 📅 2024-12-30
     ![](https://img.shields.io/github/stars/vivo-ai-lab/BlueLM.svg)
   * 簡介：BlueLM 是由 vivo AI 全球研究院自主研发的大规模预训练语言模型，本次发布包含 7B 基础 (base) 模型和 7B 对话 (chat) 模型，同时我们开源了支持 32K 的长文本基础 (base) 模型和对话 (chat) 模型。
 * TuringMM
@@ -280,15 +280,15 @@
     ![](https://img.shields.io/github/stars/lightyear-turing/TuringMM-34B-Chat.svg)
   * 簡介：TuringMM-34B-Chat是一款开源的中英文Chat模型，由北京光年无限科技有限公司基于Yi-34B开源模型、基于14w的精标教育数据进行sft微调以及15W对齐数据进行DPO偏好学习得到的一个微调模型。
 * Orion
-  * 地址：<https://github.com/OrionStarAI/Orion> ⭐ 810 | 🐛 41 | 🌐 Python | 📅 2024-06-03
+  * 地址：<https://github.com/OrionStarAI/Orion> ⭐ 809 | 🐛 41 | 🌐 Python | 📅 2024-06-03
     ![](https://img.shields.io/github/stars/OrionStarAI/Orion.svg)
   * 簡介：Orion-14B-Base是一个具有140亿参数的多语种大模型，该模型在一个包含2.5万亿token的多样化数据集上进行了训练，涵盖了中文、英语、日语、韩语等多种语言。
 * OrionStar-Yi-34B-Chat
-  * 地址：<https://github.com/OrionStarAI/OrionStar-Yi-34B-Chat> ⭐ 265 | 🐛 5 | 🌐 Python | 📅 2024-04-09
+  * 地址：<https://github.com/OrionStarAI/OrionStar-Yi-34B-Chat> ⭐ 262 | 🐛 5 | 🌐 Python | 📅 2024-04-09
     ![](https://img.shields.io/github/stars/OrionStarAI/OrionStar-Yi-34B-Chat.svg)
   * 簡介：OrionStar-Yi-34B-Chat 是猎户星空基于零一万物开源的Yi-34B模型，使用 15W+ 的高质量语料训练而来微调大模型，旨在为大模型社区用户提供卓越的交互体验。
 * MiniCPM
-  * 地址：<https://github.com/OpenBMB/MiniCPM> ⭐ 11,958 | 🐛 25 | 🌐 Jupyter Notebook | 📅 2026-11-09
+  * 地址：<https://github.com/OpenBMB/MiniCPM> ⭐ 12,341 | 🐛 30 | 🌐 Python | 📅 2026-12-14
     ![](https://img.shields.io/github/stars/OpenBMB/MiniCPM.svg)
   * 简介：MiniCPM 是面壁智能与清华大学自然语言处理实验室共同开源的系列端侧大模型，主体语言模型 MiniCPM-2B 仅有 24亿（2.4B）的非词嵌入参数量, 总计2.7B参数量。
 * Mengzi3
@@ -296,11 +296,11 @@
     ![](https://img.shields.io/github/stars/Langboat/Mengzi3.svg)
   * 简介：Mengzi3 8B/13B模型基于Llama架构，语料精选自网页、百科、社交、媒体、新闻，以及高质量的开源数据集。通过在万亿tokens上进行多语言语料的继续训练，模型的中文能力突出并且兼顾多语言能力。
 * YuLan-Mini
-  * 地址：<https://github.com/RUC-GSAI/YuLan-Mini> ⭐ 237 | 🐛 2 | 🌐 Python | 📅 2025-07-25
+  * 地址：<https://github.com/RUC-GSAI/YuLan-Mini> ⭐ 236 | 🐛 2 | 🌐 Python | 📅 2025-07-25
     ![](https://img.shields.io/github/stars/RUC-GSAI/YuLan-Mini.svg)
   * 简介：YuLan-Mini 2.4B是一个全开源、可商用、高性能的大模型，拥有 28K 上下文长度，主要擅长数学、代码、中文、英文等，仅使用预训练 1/18 的数据量达到 Qwen2.5-1.5B 相似水平。
 * MiniMax-Text-01
-  * 地址：<https://github.com/MiniMax-AI/MiniMax-01> ⭐ 3,473 | 🐛 9 | 🌐 Python | 📅 2025-07-07
+  * 地址：<https://github.com/MiniMax-AI/MiniMax-01> ⭐ 3,475 | 🐛 9 | 🌐 Python | 📅 2025-07-07
     ![](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-01.svg)
   * 简介：MiniMax-Text-01 是由 MiniMax 推出的大规模语言模型，采用混合注意力机制（Lightning Attention + Softmax Attention）与 MoE 架构，总参数量 4560 亿（456B），每个 token 激活参数量 459 亿（45.9B）。该模型在 1M tokens 上下文长度上进行训练，推理时最大可处理 4M tokens（约 800 万汉字），支持超长文本理解和生成。在 MMLU、C-SimpleQA、IFEval、Arena-Hard 等多项学术基准上表现出与 GPT-4o、DeepSeek-V3 等顶级模型相当的性能。代码采用 MIT 许可证开源，模型权重可商用。
 
@@ -308,13 +308,13 @@
 
 * VisualGLM-6B
 
-  * 地址：<https://github.com/THUDM/VisualGLM-6B> ⭐ 4,143 | 🐛 275 | 🌐 Python | 📅 2024-08-23
+  * 地址：<https://github.com/THUDM/VisualGLM-6B> ⭐ 4,132 | 🐛 275 | 🌐 Python | 📅 2024-08-23
     ![](https://img.shields.io/github/stars/THUDM/VisualGLM-6B.svg)
   * 简介：一个开源的，支持图像、中文和英文的多模态对话语言模型，语言模型基于 ChatGLM-6B，具有 62 亿参数；图像部分通过训练 BLIP2-Qformer 构建起视觉模型与语言模型的桥梁，整体模型共78亿参数。依靠来自于 CogView 数据集的30M高质量中文图文对，与300M经过筛选的英文图文对进行预训练。
 
 * CogVLM
 
-  * 地址：<https://github.com/THUDM/CogVLM> ⭐ 6,741 | 🐛 69 | 🌐 Python | 📅 2024-05-29
+  * 地址：<https://github.com/THUDM/CogVLM> ⭐ 6,734 | 🐛 69 | 🌐 Python | 📅 2024-05-29
     ![](https://img.shields.io/github/stars/THUDM/VisualGLM-6B.svg)
   * 简介：一个强大的开源视觉语言模型（VLM）。CogVLM-17B 拥有 100 亿视觉参数和 70 亿语言参数。 CogVLM-17B 在 10 个经典跨模态基准测试上取得了 SOTA 性能。CogVLM 能够准确地描述图像，几乎不会出现幻觉。
 
@@ -326,36 +326,36 @@
 
 * LLaSM
 
-  * 地址：<https://github.com/LinkSoul-AI/LLaSM> ⭐ 560 | 🐛 8 | 🌐 Python | 📅 2023-09-11
+  * 地址：<https://github.com/LinkSoul-AI/LLaSM> ⭐ 558 | 🐛 8 | 🌐 Python | 📅 2023-09-11
     ![](https://img.shields.io/github/stars/LinkSoul-AI/LLaSM.svg)
   * 简介：第一个支持中英文双语语音-文本多模态对话的开源可商用对话模型。便捷的语音输入将大幅改善以文本为输入的大模型的使用体验，同时避免了基于 ASR 解决方案的繁琐流程以及可能引入的错误。目前开源了LLaSM-Chinese-Llama-2-7B、LLaSM-Baichuan-7B等模型与数据集。
 
 * VisCPM
 
-  * 地址：<https://github.com/OpenBMB/VisCPM> ⭐ 1,063 | 🐛 9 | 🌐 Python | 📅 2024-06-13
+  * 地址：<https://github.com/OpenBMB/VisCPM> ⭐ 1,064 | 🐛 9 | 🌐 Python | 📅 2024-06-13
     ![](https://img.shields.io/github/stars/OpenBMB/VisCPM.svg)
   * 简介：一个开源的多模态大模型系列，支持中英双语的多模态对话能力（VisCPM-Chat模型）和文到图生成能力（VisCPM-Paint模型）。VisCPM基于百亿参数量语言大模型CPM-Bee（10B）训练，融合视觉编码器（Q-Former）和视觉解码器（Diffusion-UNet）以支持视觉信号的输入和输出。得益于CPM-Bee基座优秀的双语能力，VisCPM可以仅通过英文多模态数据预训练，泛化实现优秀的中文多模态能力。
 
 * MiniCPM-V
 
-  * 地址：<https://github.com/OpenBMB/MiniCPM-V> ⭐ 27,221 | 🐛 67 | 🌐 Python | 📅 2026-11-27
+  * 地址：<https://github.com/OpenBMB/MiniCPM-V> ⭐ 28,378 | 🐛 87 | 🌐 Python | 📅 2026-12-31
     ![](https://img.shields.io/github/stars/OpenBMB/MiniCPM-V.svg)
   * 简介：面向图文理解的端侧多模态大模型系列。包括MiniCPM-V 2/2.6等系列，参数量包括2B，8B等，2B多模态综合性能超越 Yi-VL 34B、CogVLM-Chat 17B、Qwen-VL-Chat 10B 等更大参数规模的模型， 8B，单图、多图和视频理解性能超越了 GPT-4V。
 
 * Qwen-VL
 
-  * 地址：<https://github.com/QwenLM/Qwen-VL> ⭐ 6,731 | 🐛 327 | 🌐 Python | 📅 2024-08-07
+  * 地址：<https://github.com/QwenLM/Qwen-VL> ⭐ 6,729 | 🐛 327 | 🌐 Python | 📅 2024-08-07
     ![](https://img.shields.io/github/stars/QwenLM/Qwen-VL.svg)
   * 简介：是阿里云研发的大规模视觉语言模型，可以以图像、文本、检测框作为输入，并以文本和检测框作为输出。特点包括：强大的性能：在四大类多模态任务的标准英文测评中上均取得同等通用模型大小下最好效果；多语言对话模型：天然支持英文、中文等多语言对话，端到端支持图片里中英双语的长文本识别；多图交错对话：支持多图输入和比较，指定图片问答，多图文学创作等；首个支持中文开放域定位的通用模型：通过中文开放域语言表达进行检测框标注；细粒度识别和理解：相比于目前其它开源LVLM使用的224分辨率，Qwen-VL是首个开源的448分辨率的LVLM模型。更高分辨率可以提升细粒度的文字识别、文档问答和检测框标注。
 
 * InternVL/1.5/2.0
-  * 地址：<https://github.com/OpenGVLab/InternVL> ⭐ 10,177 | 🐛 319 | 🌐 Python | 📅 2025-09-22
+  * 地址：<https://github.com/OpenGVLab/InternVL> ⭐ 10,175 | 🐛 322 | 🌐 Python | 📅 2025-09-22
     ![](https://img.shields.io/github/stars/OpenGVLab/InternVL.svg)
   * 简介：开源多模态大模型，也是国内首个在MMMU（多学科问答）上突破60的模型。数学基准MathVista的测试中、书生·万象的得分为66.3%，显著高于其他闭源商业模型和开源模型。在通用图表基准ChartQA、文档类基准DocVQA、信息图表类基准InfographicVQA中以及通用视觉问答基准MMBench (v1.1)中，书生万象也取得了最先进（SOTA）的表现。
 
 * MiniMax-VL-01
 
-  * 地址：<https://github.com/MiniMax-AI/MiniMax-01> ⭐ 3,473 | 🐛 9 | 🌐 Python | 📅 2025-07-07
+  * 地址：<https://github.com/MiniMax-AI/MiniMax-01> ⭐ 3,475 | 🐛 9 | 🌐 Python | 📅 2025-07-07
     ![](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-01.svg)
   * 简介：MiniMax-VL-01 是 MiniMax 推出的多模态视觉语言模型，基于 MiniMax-Text-01 构建，采用 "ViT-MLP-LLM" 架构，结合 3.03 亿参数的 Vision Transformer（ViT）进行视觉编码。支持动态分辨率机制，输入图像分辨率范围从 336×336 到 2016×2016，适用于细粒度图文理解任务。在多模态评测排行榜上取得了领先水平的表现，展现了在复杂多模态任务上的优势。
 
@@ -369,79 +369,79 @@
 
 * DoctorGLM：
 
-  * 地址：<https://github.com/xionghonglin/DoctorGLM> ⭐ 830 | 🐛 20 | 🌐 Python | 📅 2023-10-19
+  * 地址：<https://github.com/xionghonglin/DoctorGLM> ⭐ 829 | 🐛 20 | 🌐 Python | 📅 2023-10-19
     ![](https://img.shields.io/github/stars/xionghonglin/DoctorGLM.svg)
   * 简介：基于 ChatGLM-6B的中文问诊模型，通过中文医疗对话数据集进行微调，实现了包括lora、p-tuningv2等微调及部署
 
 * BenTsao：
 
-  * 地址：<https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese> ⭐ 4,998 | 🐛 28 | 🌐 Python | 📅 2026-07-04
+  * 地址：<https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese> ⭐ 4,997 | 🐛 28 | 🌐 Python | 📅 2026-07-04
     ![](https://img.shields.io/github/stars/SCIR-HI/Huatuo-Llama-Med-Chinese.svg)
   * 简介：开源了经过中文医学指令精调/指令微调(Instruct-tuning) 的LLaMA-7B模型。通过医学知识图谱和GPT3.5 API构建了中文医学指令数据集，并在此基础上对LLaMA进行了指令微调，提高了LLaMA在医疗领域的问答效果。
 
 * BianQue：
 
-  * 地址：<https://github.com/scutcyr/BianQue> ⭐ 896 | 🐛 22 | 🌐 Python | 📅 2023-10-25
+  * 地址：<https://github.com/scutcyr/BianQue> ⭐ 898 | 🐛 22 | 🌐 Python | 📅 2023-10-25
     ![](https://img.shields.io/github/stars/scutcyr/BianQue.svg)
   * 简介：一个经过指令与多轮问询对话联合微调的医疗对话大模型，基于ClueAI/ChatYuan-large-v2作为底座，使用中文医疗问答指令与多轮问询对话混合数据集进行微调。
 
 * HuatuoGPT：
 
-  * 地址：<https://github.com/FreedomIntelligence/HuatuoGPT> ⭐ 1,334 | 🐛 3 | 🌐 Python | 📅 2024-12-16
+  * 地址：<https://github.com/FreedomIntelligence/HuatuoGPT> ⭐ 1,339 | 🐛 3 | 🌐 Python | 📅 2024-12-16
     ![](https://img.shields.io/github/stars/FreedomIntelligence/HuatuoGPT.svg)
   * 简介：开源了经过中文医学指令精调/指令微调(Instruct-tuning)的一个GPT-like模型
 
 * Med-ChatGLM：
 
-  * 地址：<https://github.com/SCIR-HI/Med-ChatGLM> ⭐ 1,042 | 🐛 30 | 🌐 Python | 📅 2023-05-19
+  * 地址：<https://github.com/SCIR-HI/Med-ChatGLM> ⭐ 1,044 | 🐛 30 | 🌐 Python | 📅 2023-05-19
     ![](https://img.shields.io/github/stars/SCIR-HI/Med-ChatGLM.svg)
   * 简介：基于中文医学知识的ChatGLM模型微调，微调数据与BenTsao相同。
 
 * QiZhenGPT：
 
-  * 地址：<https://github.com/CMKRG/QiZhenGPT> ⭐ 783 | 🐛 8 | 🌐 Python | 📅 2024-08-09
+  * 地址：<https://github.com/CMKRG/QiZhenGPT> ⭐ 781 | 🐛 8 | 🌐 Python | 📅 2024-08-09
     ![](https://img.shields.io/github/stars/CMKRG/QiZhenGPT.svg)
   * 简介：该项目利用启真医学知识库构建的中文医学指令数据集，并基于此在LLaMA-7B模型上进行指令精调，大幅提高了模型在中文医疗场景下效果，首先针对药品知识问答发布了评测数据集，后续计划优化疾病、手术、检验等方面的问答效果，并针对医患问答、病历自动生成等应用展开拓展。
 
 * ChatMed：
 
-  * 地址：<https://github.com/michael-wzhu/ChatMed> ⭐ 629 | 🐛 8 | 🌐 Python | 📅 2023-07-16
+  * 地址：<https://github.com/michael-wzhu/ChatMed> ⭐ 628 | 🐛 8 | 🌐 Python | 📅 2023-07-16
     ![](https://img.shields.io/github/stars/michael-wzhu/ChatMed.svg)
   * 简介：该项目推出ChatMed系列中文医疗大规模语言模型，模型主干为LlaMA-7b并采用LoRA微调，具体包括ChatMed-Consult : 基于中文医疗在线问诊数据集ChatMed\_Consult\_Dataset的50w+在线问诊+ChatGPT回复作为训练集；ChatMed-TCM : 基于中医药指令数据集ChatMed\_TCM\_Dataset，以开源的中医药知识图谱为基础，采用以实体为中心的自指令方法(entity-centric self-instruct)，调用ChatGPT得到2.6w+的围绕中医药的指令数据训练得到。
 
 * XrayGLM，首个会看胸部X光片的中文多模态医学大模型：
 
-  * 地址：<https://github.com/WangRongsheng/XrayGLM> ⭐ 1,084 | 🐛 28 | 🌐 Python | 📅 2024-11-20
+  * 地址：<https://github.com/WangRongsheng/XrayGLM> ⭐ 1,086 | 🐛 28 | 🌐 Python | 📅 2024-11-20
     ![](https://img.shields.io/github/stars/WangRongsheng/XrayGLM.svg)
   * 简介：该项目为促进中文领域医学多模态大模型的研究发展，发布了XrayGLM数据集及模型，其在医学影像诊断和多轮交互对话上显示出了非凡的潜力。
 
 * MeChat，中文心理健康支持对话大模型：
 
-  * 地址：<https://github.com/qiuhuachuan/smile> ⭐ 538 | 🐛 2 | 🌐 Python | 📅 2024-11-17
+  * 地址：<https://github.com/qiuhuachuan/smile> ⭐ 539 | 🐛 2 | 🌐 Python | 📅 2024-11-17
     ![](https://img.shields.io/github/stars/qiuhuachuan/smile.svg)
   * 简介：该项目开源的中文心理健康支持通用模型由 ChatGLM-6B LoRA 16-bit 指令微调得到。数据集通过调用gpt-3.5-turbo API扩展真实的心理互助 QA为多轮的心理健康支持多轮对话，提高了通用语言大模型在心理健康支持领域的表现，更加符合在长程多轮对话的应用场景。
 
 * MedicalGPT
 
-  * 地址：<https://github.com/shibing624/MedicalGPT> ⭐ 5,910 | 🐛 6 | 🌐 Python | 📅 2026-09-15
+  * 地址：<https://github.com/shibing624/MedicalGPT> ⭐ 5,942 | 🐛 5 | 🌐 Python | 📅 2026-12-18
     ![](https://img.shields.io/github/stars/shibing624/MedicalGPT.svg)
   * 简介：训练医疗大模型，实现包括二次预训练、有监督微调、奖励建模、强化学习训练。发布中文医疗LoRA模型shibing624/ziya-llama-13b-medical-lora，基于Ziya-LLaMA-13B-v1模型，SFT微调了一版医疗模型，医疗问答效果有提升，发布微调后的LoRA权重。
 
 * Sunsimiao
 
-  * 地址：<https://github.com/thomas-yanxin/Sunsimiao> ⭐ 469 | 🐛 6 | 🌐 Python | 📅 2024-09-13
+  * 地址：<https://github.com/thomas-yanxin/Sunsimiao> ⭐ 470 | 🐛 6 | 🌐 Python | 📅 2024-09-13
     ![](https://img.shields.io/github/stars/thomas-yanxin/Sunsimiao.svg)
   * 简介：Sunsimiao是一个开源的中文医疗大模型，该模型基于baichuan-7B和ChatGLM-6B底座模型在十万级高质量的中文医疗数据中微调而得。
 
 * ShenNong-TCM-LLM
 
-  * 地址：<https://github.com/michael-wzhu/ShenNong-TCM-LLM> ⭐ 516 | 🐛 7 | 🌐 Python | 📅 2023-08-31
+  * 地址：<https://github.com/michael-wzhu/ShenNong-TCM-LLM> ⭐ 520 | 🐛 7 | 🌐 Python | 📅 2023-08-31
     ![](https://img.shields.io/github/stars/michael-wzhu/ShenNong-TCM-LLM.svg)
   * 简介：该项目开源了ShenNong中医药大规模语言模型，该模型以LlaMA为底座，采用LoRA (rank=16)微调得到。微调代码与ChatMed代码库相同。此外该项目还开源了中医药指令微调数据集。
 
 * SoulChat
 
-  * 地址：<https://github.com/scutcyr/SoulChat> ⭐ 777 | 🐛 16 | 🌐 Python | 📅 2024-06-15
+  * 地址：<https://github.com/scutcyr/SoulChat> ⭐ 776 | 🐛 16 | 🌐 Python | 📅 2024-06-15
     ![](https://img.shields.io/github/stars/scutcyr/SoulChat.svg)
   * 简介：该项目开源了经过百万规模心理咨询领域中文长文本指令与多轮共情对话数据联合指令微调的心理健康大模型灵心（SoulChat），该模型以ChatGLM-6B作为初始化模型，进行了全量参数的指令微调。
 
@@ -453,19 +453,19 @@
 
 * DISC-MedLLM
 
-  * 地址：<https://github.com/FudanDISC/DISC-MedLLM> ⭐ 569 | 🐛 16 | 🌐 Python | 📅 2023-10-28
+  * 地址：<https://github.com/FudanDISC/DISC-MedLLM> ⭐ 570 | 🐛 16 | 🌐 Python | 📅 2023-10-28
     ![](https://img.shields.io/github/stars/FudanDISC/DISC-MedLLM.svg)
   * 简介：该项目是由复旦大学发布的针对医疗健康对话式场景而设计的医疗领域大模型与数据集，该模型由DISC-Med-SFT数据集基于Baichuan-13B-Base指令微调得到。
 
 * Taiyi-LLM
 
-  * 地址：<https://github.com/DUTIR-BioNLP/Taiyi-LLM> ⭐ 173 | 🐛 0 | 🌐 Python | 📅 2025-07-28
+  * 地址：<https://github.com/DUTIR-BioNLP/Taiyi-LLM> ⭐ 174 | 🐛 0 | 🌐 Python | 📅 2025-07-28
     ![](https://img.shields.io/github/stars/DUTIR-BioNLP/Taiyi-LLM.svg)
   * 简介：该项目由大连理工大学信息检索研究室开发的中英双语医学大模型"太一"，收集整理了丰富的中英双语生物医学自然语言处理（BioNLP）训练语料，总共包含38个中文数据集，通过丰富的中英双语任务指令数据（超过100W条样本）进行大模型（Qwen-7B-base）指令微调，使模型具备了出色的中英双语生物医学智能问答、医患对话、报告生成、信息抽取、机器翻译、标题生成、文本分类等多种BioNLP能力。
 
 * WiNGPT
 
-  * 地址：<https://github.com/winninghealth/WiNGPT2> ⭐ 436 | 🐛 2 | 🌐 Python | 📅 2024-11-28
+  * 地址：<https://github.com/winninghealth/WiNGPT2> ⭐ 433 | 🐛 2 | 🌐 Python | 📅 2024-11-28
     ![](https://img.shields.io/github/stars/winninghealth/WiNGPT2.svg)
   * 简介：WiNGPT是一个基于GPT的医疗垂直领域大模型，基于Qwen-7b1作为基础预训练模型，在此技术上进行了继续预训练，指令微调等，该项目具体开源了WiNGPT2-7B-Base与WiNGPT2-7B-Chat模型。
 
@@ -477,7 +477,7 @@
 
 * MindChat
 
-  * 地址：<https://github.com/X-D-Lab/MindChat> ⭐ 722 | 🐛 5 | 🌐 Python | 📅 2024-09-13
+  * 地址：<https://github.com/X-D-Lab/MindChat> ⭐ 723 | 🐛 5 | 🌐 Python | 📅 2024-09-13
     ![](https://img.shields.io/github/stars/X-D-Lab/MindChat.svg)
   * 简介：心理大模型——漫谈(MindChat)期望从心理咨询、心理评估、心理诊断、心理治疗四个维度帮助人们纾解心理压力与解决心理困惑，为用户提供隐私、温暖、安全、及时、方便的对话环境，从而帮助用户克服各种困难和挑战，实现自我成长和发展。MindChat是一个基于Qwen作为基础预训练模型，并在此基础上进行指令微调得到的心理垂域大模型。
 
@@ -487,19 +487,19 @@
 
 * 獬豸(LawGPT\_zh): 中文法律对话语言模型
 
-  * 地址：<https://github.com/LiuHC0428/LAW-GPT> ⭐ 1,196 | 🐛 28 | 🌐 Python | 📅 2024-05-13
+  * 地址：<https://github.com/LiuHC0428/LAW-GPT> ⭐ 1,197 | 🐛 28 | 🌐 Python | 📅 2024-05-13
     ![](https://img.shields.io/github/stars/LiuHC0428/LAW-GPT.svg)
   * 简介: 本项目开源的中文法律通用模型由ChatGLM-6B LoRA 16-bit指令微调得到。数据集包括现有的法律问答数据集和基于法条和真实案例指导的self-Instruct构建的高质量法律文本问答，提高了通用语言大模型在法律领域的表现，提高了模型回答的可靠性和专业程度。
 
 * LaWGPT：基于中文法律知识的大语言模型
 
-  * 地址：<https://github.com/pengxiao-song/LaWGPT> ⭐ 6,051 | 🐛 86 | 🌐 Python | 📅 2024-06-11
+  * 地址：<https://github.com/pengxiao-song/LaWGPT> ⭐ 6,048 | 🐛 86 | 🌐 Python | 📅 2024-06-11
     ![](https://img.shields.io/github/stars/pengxiao-song/LaWGPT.svg)
   * 简介：该系列模型在通用中文基座模型（如 Chinese-LLaMA、ChatGLM 等）的基础上扩充法律领域专有词表、大规模中文法律语料预训练，增强了大模型在法律领域的基础语义理解能力。在此基础上，构造法律领域对话问答数据集、中国司法考试数据集进行指令精调，提升了模型对法律内容的理解和执行能力。
 
 * LexiLaw：中文法律大模型
 
-  * 地址：<https://github.com/CSHaitao/LexiLaw> ⭐ 1,059 | 🐛 53 | 🌐 Python | 📅 2026-03-12
+  * 地址：<https://github.com/CSHaitao/LexiLaw> ⭐ 1,067 | 🐛 53 | 🌐 Python | 📅 2026-03-12
     ![](https://img.shields.io/github/stars/CSHaitao/LexiLaw.svg)
   * 简介：LexiLaw 是一个基于 ChatGLM-6B微调的中文法律大模型，通过在法律领域的数据集上进行微调。该模型旨在为法律从业者、学生和普通用户提供准确、可靠的法律咨询服务，包括具体法律问题的咨询，还是对法律条款、案例解析、法规解读等方面的查询。
 
@@ -517,7 +517,7 @@
 
 * ChatLaw-法律大模型
 
-  * 地址：<https://github.com/PKU-YuanGroup/ChatLaw> ⭐ 7,641 | 🐛 66 | 📅 2025-01-04
+  * 地址：<https://github.com/PKU-YuanGroup/ChatLaw> ⭐ 7,660 | 🐛 66 | 📅 2025-01-04
     ![](https://img.shields.io/github/stars/PKU-YuanGroup/ChatLaw.svg)
   * 简介：由北大开源的一系列法律领域的大模型，包括ChatLaw-13B（基于姜子牙Ziya-LLaMA-13B-v1训练而来），ChatLaw-33B（基于Anima-33B训练而来，逻辑推理能力大幅提升），ChatLaw-Text2Vec，使用93w条判决案例做成的数据集基于BERT训练了一个相似度匹配模型，可将用户提问信息和对应的法条相匹配。
 
@@ -535,13 +535,13 @@
 
 * 夫子•明察司法大模型
 
-  * 地址：<https://github.com/irlab-sdu/fuzi.mingcha> ⭐ 403 | 🐛 15 | 🌐 Python | 📅 2025-07-30
+  * 地址：<https://github.com/irlab-sdu/fuzi.mingcha> ⭐ 404 | 🐛 15 | 🌐 Python | 📅 2025-07-30
     ![](https://img.shields.io/github/stars/irlab-sdu/fuzi.mingcha.svg)
   * 简介：该项目由是由山东大学、浪潮云、中国政法大学联合研发，以 ChatGLM 为大模型底座，基于海量中文无监督司法语料（包括各类判决文书、法律法规等）与有监督司法微调数据（包括法律问答、类案检索）训练的中文司法大模型。该模型支持法条检索、案例分析、三段论推理判决以及司法对话等功能。
 
 * DISC-LawLLM
 
-  * 地址：<https://github.com/FudanDISC/DISC-LawLLM> ⭐ 961 | 🐛 31 | 🌐 Python | 📅 2025-05-27
+  * 地址：<https://github.com/FudanDISC/DISC-LawLLM> ⭐ 964 | 🐛 31 | 🌐 Python | 📅 2025-05-27
     ![](https://img.shields.io/github/stars/FudanDISC/DISC-LawLLM.svg)
   * 简介：该项目由由复旦大学数据智能与社会计算实验室 (Fudan-DISC) 开发并开源的法律领域大模型，包括数据集，基于 Baichuan-13B-Base 进行微调的模型，且增加了检索增强模块。
 
@@ -563,13 +563,13 @@
 
 * XuanYuan（轩辕）：首个千亿级中文金融对话模型
 
-  * 地址：<https://github.com/Duxiaoman-DI/XuanYuan> ⭐ 1,325 | 🐛 30 | 🌐 Python | 📅 2025-01-07
+  * 地址：<https://github.com/Duxiaoman-DI/XuanYuan> ⭐ 1,326 | 🐛 30 | 🌐 Python | 📅 2025-01-07
     ![](https://img.shields.io/github/stars/Duxiaoman-DI/XuanYuan.svg)
   * 简介：轩辕是国内首个开源的千亿级中文对话大模型，同时也是首个针对中文金融领域优化的千亿级开源对话大模型。轩辕在BLOOM-176B的基础上针对中文通用领域和金融领域进行了针对性的预训练与微调，它不仅可以应对通用领域的问题，也可以解答与金融相关的各类问题，为用户提供准确、全面的金融信息和建议。
 
 * FinGPT
 
-  * 地址：<https://github.com/AI4Finance-Foundation/FinGPT> ⭐ 21,753 | 🐛 49 | 🌐 Jupyter Notebook | 📅 2026-11-18
+  * 地址：<https://github.com/AI4Finance-Foundation/FinGPT> ⭐ 21,899 | 🐛 49 | 🌐 Jupyter Notebook | 📅 2026-12-31
     ![](https://img.shields.io/github/stars/AI4Finance-Foundation/FinGPT.svg)
   * 简介：该项目开源了多个金融大模型，包括ChatGLM-6B/ChatGLM2-6B+LoRA和LLaMA-7B+LoRA的金融大模型，收集了包括金融新闻、社交媒体、财报等中英文训练数据。
 
@@ -593,25 +593,25 @@
 
 * 桃李（Taoli）：
 
-  * 地址：<https://github.com/blcuicall/taoli> ⭐ 194 | 🐛 6 | 🌐 Python | 📅 2023-11-13
+  * 地址：<https://github.com/blcuicall/taoli> ⭐ 195 | 🐛 6 | 🌐 Python | 📅 2023-11-13
     ![](https://img.shields.io/github/stars/blcuicall/taoli.svg)
   * 简介：一个在国际中文教育领域数据上进行了额外训练的模型。项目基于目前国际中文教育领域流通的500余册国际中文教育教材与教辅书、汉语水平考试试题以及汉语学习者词典等，构建了国际中文教育资源库，构造了共计 88000 条的高质量国际中文教育问答数据集，并利用收集到的数据对模型进行指令微调，让模型习得将知识应用到具体场景中的能力。
 
 * EduChat：
 
-  * 地址：<https://github.com/icalk-nlp/EduChat> ⭐ 974 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2025-07-18
+  * 地址：<https://github.com/icalk-nlp/EduChat> ⭐ 975 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2025-07-18
     ![](https://img.shields.io/github/stars/icalk-nlp/EduChat.svg)
   * 简介：该项目华东师范大学计算机科学与技术学院的EduNLP团队研发，主要研究以预训练大模型为基底的教育对话大模型相关技术，融合多样化的教育垂直领域数据，辅以指令微调、价值观对齐等方法，提供教育场景下自动出题、作业批改、情感支持、课程辅导、高考咨询等丰富功能，服务于广大老师、学生和家长群体，助力实现因材施教、公平公正、富有温度的智能教育。
 
 * chatglm-maths：
 
-  * 地址：<https://github.com/yongzhuo/chatglm-maths> ⭐ 165 | 🐛 5 | 🌐 Python | 📅 2023-08-24
+  * 地址：<https://github.com/yongzhuo/chatglm-maths> ⭐ 164 | 🐛 5 | 🌐 Python | 📅 2023-08-24
     ![](https://img.shields.io/github/stars/yongzhuo/chatglm-maths.svg)
   * 简介：基于chatglm-6b微调/LORA/PPO/推理的数学题解题大模型, 样本为自动生成的整数/小数加减乘除运算, 可gpu/cpu部署，开源了训练数据集等。
 
 * MathGLM：
 
-  * 地址：<https://github.com/THUDM/MathGLM> ⭐ 327 | 🐛 10 | 🌐 Python | 📅 2023-11-20
+  * 地址：<https://github.com/THUDM/MathGLM> ⭐ 325 | 🐛 10 | 🌐 Python | 📅 2023-11-20
     ![](https://img.shields.io/github/stars/THUDM/MathGLM.svg)
   * 简介：该项目由THUDM研发，开源了多个能进行20亿参数可以进行准确多位算术运算的语言模型，同时开源了可用于算术运算微调的数据集。
 
@@ -625,13 +625,13 @@
 
 * 天文大语言模型StarGLM：
 
-  * 地址：<https://github.com/Yu-Yang-Li/StarGLM> ⭐ 333 | 🐛 12 | 🌐 Python | 📅 2026-10-19
+  * 地址：<https://github.com/Yu-Yang-Li/StarGLM> ⭐ 335 | 🐛 12 | 🌐 Python | 📅 2026-10-19
     ![](https://img.shields.io/github/stars/Yu-Yang-Li/StarGLM.svg)
   * 简介：基于ChatGLM训练了天文大语言模型，以期缓解大语言模型在部分天文通用知识和前沿变星领域的幻觉现象，为接下来可处理天文多模态任务、部署于望远镜阵列的观测Agent——司天大脑（数据智能处理）打下基础。
 
 * TransGPT·致远：
 
-  * 地址：<https://github.com/DUOMO/TransGPT> ⭐ 837 | 🐛 19 | 🌐 Python | 📅 2023-09-14
+  * 地址：<https://github.com/DUOMO/TransGPT> ⭐ 836 | 🐛 19 | 🌐 Python | 📅 2023-09-14
     ![](https://img.shields.io/github/stars/DUOMO/TransGPT.svg)
   * 简介：开源交通大模型，主要致力于在真实交通行业中发挥实际价值。它能够实现交通情况预测、智能咨询助手、公共交通服务、交通规划设计、交通安全教育、协助管理、交通事故报告和分析、自动驾驶辅助系统等功能。
 
@@ -644,39 +644,39 @@
 ##### 电商
 
 * EcomGPT
-  * 地址：<https://github.com/Alibaba-NLP/EcomGPT> ⭐ 279 | 🐛 10 | 🌐 Python | 📅 2023-09-26
+  * 地址：<https://github.com/Alibaba-NLP/EcomGPT> ⭐ 280 | 🐛 10 | 🌐 Python | 📅 2023-09-26
     ![](https://img.shields.io/github/stars/Alibaba-NLP/EcomGPT.svg)
   * 简介：一个由阿里发布的面向电商领域的语言模型，该模型基于BLOOMZ在电商指令微调数据集上微调得到，人工评估在12个电商评测数据集上超过ChatGPT。
 
 ##### 网络安全
 
 * SecGPT
-  * 地址：<https://github.com/Clouditera/secgpt> ⭐ 3,138 | 🐛 49 | 🌐 Python | 📅 2025-06-25
+  * 地址：<https://github.com/Clouditera/secgpt> ⭐ 3,160 | 🐛 49 | 🌐 Python | 📅 2025-06-25
     ![](https://img.shields.io/github/stars/Clouditera/secgpt.svg)
   * 简介：开项目开源了网络安全大模型，该模型基于Baichuan-13B采用Lora做预训练和SFT训练，此外该项目还开源了相关预训练和指令微调数据集等资源。
 
 ##### 农业
 
 * 后稷（AgriMa）：
-  * 地址：<https://github.com/zhiweihu1103/AgriMa> ⭐ 187 | 🐛 7 | 🌐 Python | 📅 2026-03-19
+  * 地址：<https://github.com/zhiweihu1103/AgriMa> ⭐ 188 | 🐛 7 | 🌐 Python | 📅 2026-03-19
     ![](https://img.shields.io/github/stars/zhiweihu1103/AgriMa.svg)
   * 简介：首个中文开源农业大模型是由山西大学、山西农业大学与The Fin AI联合研发，以Baichuan为底座，基于海量有监督农业领域相关数据微调，具备广泛的农业知识和智能分析能力，该模型旨在为农业领域提供全面而高效的信息处理和决策支持。
 * 稷丰（AgriAgent）：
-  * 简介：首个开源中文农业多模态大模型是由山西农业大学研发，以[MiniCPM-Llama3-V 2.5](https://github.com/OpenBMB/MiniCPM-V) ⭐ 27,221 | 🐛 67 | 🌐 Python | 📅 2026-11-27为底座，能够从图像、文本、气象数据等多源信息中提取有用信息，为农业生产提供全面、精准的智能化解决方案。我们致力于将稷丰应用于作物健康监测、病虫害识别、土壤肥力分析、农田管理优化等多个方面，帮助农民提升生产效率，减少资源浪费，促进农业的可持续发展。
-  * 地址：<https://github.com/zhiweihu1103/AgriAgent> ⭐ 130 | 🐛 2 | 🌐 Python | 📅 2026-03-19
+  * 简介：首个开源中文农业多模态大模型是由山西农业大学研发，以[MiniCPM-Llama3-V 2.5](https://github.com/OpenBMB/MiniCPM-V) ⭐ 28,378 | 🐛 87 | 🌐 Python | 📅 2026-12-31为底座，能够从图像、文本、气象数据等多源信息中提取有用信息，为农业生产提供全面、精准的智能化解决方案。我们致力于将稷丰应用于作物健康监测、病虫害识别、土壤肥力分析、农田管理优化等多个方面，帮助农民提升生产效率，减少资源浪费，促进农业的可持续发展。
+  * 地址：<https://github.com/zhiweihu1103/AgriAgent> ⭐ 132 | 🐛 2 | 🌐 Python | 📅 2026-03-19
     ![](https://img.shields.io/github/stars/zhiweihu1103/AgriAgent.svg)
 
 #### 2.2 LangChain应用
 
 * langchain-ChatGLM：
 
-  * 地址：<https://github.com/imClumsyPanda/langchain-ChatGLM> ⭐ 38,715 | 🐛 21 | 🌐 Python | 📅 2025-11-10
+  * 地址：<https://github.com/imClumsyPanda/langchain-ChatGLM> ⭐ 38,710 | 🐛 23 | 🌐 Python | 📅 2025-11-10
     ![](https://img.shields.io/github/stars/imClumsyPanda/langchain-ChatGLM.svg)
   * 简介：基于本地知识库的问答应用，目标期望建立一套对中文场景与开源模型支持友好、可离线运行的知识库问答解决方案。建立了全流程可使用开源模型实现的本地知识库问答应用。现已支持使用 ChatGLM-6B 等大语言模型直接接入，或通过 fastchat api 形式接入 Vicuna, Alpaca, LLaMA, Koala, RWKV 等模型。
 
 * LangChain-ChatGLM-Webui：
 
-  * 地址：<https://github.com/thomas-yanxin/LangChain-ChatGLM-Webui> ⭐ 3,302 | 🐛 47 | 🌐 Python | 📅 2024-04-15
+  * 地址：<https://github.com/thomas-yanxin/LangChain-ChatGLM-Webui> ⭐ 3,295 | 🐛 47 | 🌐 Python | 📅 2024-04-15
     ![](https://img.shields.io/github/stars/thomas-yanxin/LangChain-ChatGLM-Webui.svg)
   * 简介：利用LangChain和ChatGLM-6B系列模型制作的Webui, 提供基于本地知识的大模型应用。目前支持上传 txt、docx、md、pdf等文本格式文件, 提供包括ChatGLM-6B系列、Belle系列等模型文件以及GanymedeNil/text2vec-large-chinese、nghuyong/ernie-3.0-base-zh、nghuyong/ernie-3.0-nano-zh等Embedding模型。
 
@@ -688,25 +688,25 @@
 
 * Chinese-LangChain：
 
-  * 地址：<https://github.com/yanqiangmiffy/Chinese-LangChain> ⭐ 2,816 | 🐛 51 | 🌐 Python | 📅 2023-06-20
+  * 地址：<https://github.com/yanqiangmiffy/Chinese-LangChain> ⭐ 2,811 | 🐛 51 | 🌐 Python | 📅 2023-06-20
     ![](https://img.shields.io/github/stars/yanqiangmiffy/Chinese-LangChain.svg)
   * 简介：基于ChatGLM-6b+langchain实现本地化知识库检索与智能答案生成（包括互联网检索结果接入）
 
 * Lagent：
 
-  * 地址：<https://github.com/InternLM/lagent> ⭐ 2,280 | 🐛 39 | 🌐 Python | 📅 2026-11-12
+  * 地址：<https://github.com/InternLM/lagent> ⭐ 2,278 | 🐛 46 | 🌐 Python | 📅 2026-12-16
     ![](https://img.shields.io/github/stars/InternLM/lagent.svg)
   * 简介：Lagent 是一个轻量级、开源的基于大语言模型的智能体（agent）框架，支持用户快速地将一个大语言模型转变为多种类型的智能体。具体实现了多种类型的智能体，如经典的 ReAct，AutoGPT 和 ReWoo 等智能体。框架简单易拓展. 只需要不到20行代码你就能够创造出一个你自己的智能体（agent）。同时支持了 Python 解释器、API 调用和搜索三类常用典型工具。灵活支持多个大语言模型. 提供了多种大语言模型支持包括 InternLM、Llama-2 等开源模型和 GPT-4/3.5 等基于 API 的闭源模型。
 
 * DemoGPT：
 
-  * 地址：<https://github.com/melih-unsal/DemoGPT> ⭐ 1,906 | 🐛 10 | 🌐 Python | 📅 2026-04-01
+  * 地址：<https://github.com/melih-unsal/DemoGPT> ⭐ 1,911 | 🐛 9 | 🌐 Python | 📅 2026-12-14
     ![](https://img.shields.io/github/stars/melih-unsal/DemoGPT.svg)
   * 简介：⚡ DemoGPT 使您只需使用提示即可创建快速演示。 ⚡
 
 * ChatDev：
 
-  * 地址：<https://github.com/OpenBMB/ChatDev> ⭐ 34,915 | 🐛 145 | 🌐 Python | 📅 2026-11-06
+  * 地址：<https://github.com/OpenBMB/ChatDev> ⭐ 35,023 | 🐛 137 | 🌐 Python | 📅 2026-11-06
     ![](https://img.shields.io/github/stars/OpenBMB/ChatDev.svg)
   * 简介：ChatDev是一家虚拟软件公司，通过担任不同角色的各种智能代理进行运营，包括首席执行官、首席技术官、程序员、测试员等。 这些代理形成了一个多代理组织结构，并因“通过编程彻底改变数字世界”的使命而团结在一起。 ChatDev中的代理通过参加专门的功能研讨会进行协作，包括设计、编码、测试和记录等任务。
 
@@ -720,37 +720,37 @@
 
 * wenda：
 
-  * 地址：<https://github.com/wenda-LLM/wenda> ⭐ 6,132 | 🐛 55 | 🌐 JavaScript | 📅 2025-01-23
+  * 地址：<https://github.com/wenda-LLM/wenda> ⭐ 6,118 | 🐛 55 | 🌐 JavaScript | 📅 2025-01-23
     ![](https://img.shields.io/github/stars/wenda-LLM/wenda.svg)
   * 简介：一个LLM调用平台。为小模型外挂知识库查找和设计自动执行动作，实现不亚于于大模型的生成能力。
 
 * JittorLLMs：
 
-  * 地址：<https://github.com/Jittor/JittorLLMs> ⭐ 2,399 | 🐛 148 | 🌐 Python | 📅 2025-02-22
+  * 地址：<https://github.com/Jittor/JittorLLMs> ⭐ 2,396 | 🐛 148 | 🌐 Python | 📅 2025-02-22
     ![](https://img.shields.io/github/stars/Jittor/JittorLLMs.svg)
   * 简介：计图大模型推理库：笔记本没有显卡也能跑大模型，具有成本低，支持广，可移植，速度快等优势。
 
 * LMFlow:
 
-  * 地址：<https://github.com/OptimalScale/LMFlow> ⭐ 8,483 | 🐛 87 | 🌐 Python | 📅 2026-08-10
+  * 地址：<https://github.com/OptimalScale/LMFlow> ⭐ 8,473 | 🐛 88 | 🌐 Python | 📅 2026-08-10
     ![](https://img.shields.io/github/stars/OptimalScale/LMFlow.svg)
   * 简介：LMFlow是香港科技大学LMFlow团队开发的大模型微调工具箱。LMFlow工具箱具有可扩展性强、高效、方便的特性。LMFlow仅使用180K条数据微调，即可得到在Huggingface榜单第一名的Robin模型。LMFlow支持用户快速训练个性化模型，仅需单张3090和5个小时即可微调70亿参数定制化模型。
 
 * fastllm：
 
-  * 地址：<https://github.com/ztxz16/fastllm> ⭐ 5,136 | 🐛 367 | 🌐 C++ | 📅 2026-12-02
+  * 地址：<https://github.com/ztxz16/fastllm> ⭐ 5,141 | 🐛 475 | 🌐 C++ | 📅 2026-12-31
     ![](https://img.shields.io/github/stars/ztxz16/fastllm.svg)
   * 简介：纯c++的全平台llm加速库，chatglm-6B级模型单卡可达10000+token / s，支持moss, chatglm, baichuan模型，手机端流畅运行。
 
 * WebCPM
 
-  * 地址：<https://github.com/thunlp/WebCPM> ⭐ 909 | 🐛 5 | 🌐 HTML | 📅 2023-11-25
+  * 地址：<https://github.com/thunlp/WebCPM> ⭐ 908 | 🐛 5 | 🌐 HTML | 📅 2023-11-25
     ![](https://img.shields.io/github/stars/thunlp/WebCPM.svg)
   * 简介：一个支持可交互网页搜索的中文大模型。
 
 * GPT Academic：
 
-  * 地址：<https://github.com/binary-husky/gpt_academic> ⭐ 71,747 | 🐛 332 | 🌐 Python | 📅 2026-01-25
+  * 地址：<https://github.com/binary-husky/gpt_academic> ⭐ 71,816 | 🐛 335 | 🌐 Python | 📅 2026-01-25
     ![](https://img.shields.io/github/stars/binary-husky/gpt_academic.svg)
   * 简介：为GPT/GLM提供图形交互界面，特别优化论文阅读润色体验，支持并行问询多种LLM模型，支持清华chatglm等本地模型。兼容复旦MOSS, llama, rwkv, 盘古等。
 
@@ -762,19 +762,19 @@
 
 * CreativeChatGLM：
 
-  * 地址：<https://github.com/ypwhs/CreativeChatGLM> ⭐ 246 | 🐛 21 | 🌐 Python | 📅 2024-07-08
+  * 地址：<https://github.com/ypwhs/CreativeChatGLM> ⭐ 244 | 🐛 21 | 🌐 Python | 📅 2024-07-08
     ![](https://img.shields.io/github/stars/ypwhs/CreativeChatGLM.svg)
   * 简介：可以使用修订和续写的功能来生成创意内容，可以使用“续写”按钮帮 ChatGLM 想一个开头，并让它继续生成更多的内容，你可以使用“修订”按钮修改最后一句 ChatGLM 的回复。
 
 * docker-llama2-chat：
 
-  * 地址：<https://github.com/soulteary/docker-llama2-chat> ⭐ 534 | 🐛 11 | 🌐 Python | 📅 2023-08-14
+  * 地址：<https://github.com/soulteary/docker-llama2-chat> ⚠️ Archived
     ![](https://img.shields.io/github/stars/soulteary/docker-llama2-chat.svg)
   * 简介：开源了一个只需要三步就可以上手LLaMA2的快速部署方案。
 
 * ChatGLM2-Voice-Cloning：
 
-  * 地址：<https://github.com/KevinWang676/ChatGLM2-Voice-Cloning> ⭐ 614 | 🐛 12 | 🌐 Python | 📅 2023-08-11
+  * 地址：<https://github.com/KevinWang676/ChatGLM2-Voice-Cloning> ⭐ 616 | 🐛 12 | 🌐 Python | 📅 2023-08-11
     ![](https://img.shields.io/github/stars/KevinWang676/ChatGLM2-Voice-Cloning.svg)
   * 简介：实现了一个可以和喜欢的角色沉浸式对话的应用，主要采用ChatGLM2+声音克隆+视频对话的技术。
 
@@ -786,13 +786,13 @@
 
 * LazyLLM
 
-  * 地址：<https://github.com/LazyAGI/LazyLLM> ⭐ 3,896 | 🐛 76 | 🌐 Python | 📅 2026-11-20
+  * 地址：<https://github.com/LazyAGI/LazyLLM> ⭐ 3,897 | 🐛 88 | 🌐 Python | 📅 2026-12-21
     ![](https://img.shields.io/github/stars/LazyAGI/LazyLLM.svg)
   * 简介：LazyLLM是一款低代码构建多Agent大模型应用的开发工具，协助开发者用极低的成本构建复杂的AI应用，并可以持续的迭代优化效果。LazyLLM提供了更为灵活的应用功能定制方式，并实现了一套轻量级网管机制来支持一键部署多Agent应用，支持流式输出，兼容多个Iaas平台，且支持对应用中的模型进行持续微调。
 
 * MemFree
 
-  * 地址：<https://github.com/memfreeme/memfree> ⭐ 1,514 | 🐛 25 | 🌐 TypeScript | 📅 2026-07-06
+  * 地址：<https://github.com/memfreeme/memfree> ⭐ 1,520 | 🐛 25 | 🌐 TypeScript | 📅 2026-07-06
     ![](https://img.shields.io/github/stars/memfreeme/memfree.svg)
   * 简介：MemFree 是一个开源的 Hybrid AI 搜索引擎，可以同时对您的个人知识库（如书签、笔记、文档等）和互联网进行搜索, 为你提供最佳答案。MemFree 支持自托管的极速无服务器向量数据库，支持自托管的极速Local Embedding and Rerank Service，支持一键部署。
 
@@ -802,7 +802,7 @@
 
 * MNBVC
 
-  * 地址：<https://github.com/esbatmop/MNBVC> ⭐ 4,319 | 🐛 22 | 📅 2026-10-25
+  * 地址：<https://github.com/esbatmop/MNBVC> ⭐ 4,335 | 🐛 22 | 📅 2026-12-13
     ![](https://img.shields.io/github/stars/esbatmop/MNBVC.svg)
   * 数据集说明：超大规模中文语料集，不但包括主流文化，也包括各个小众文化甚至火星文的数据。MNBVC数据集包括新闻、作文、小说、书籍、杂志、论文、台词、帖子、wiki、古诗、歌词、商品介绍、笑话、糗事、聊天记录等一切形式的纯文本中文数据。数据均来源于互联网收集，且在持续更新中。
 
@@ -813,7 +813,7 @@
 
 * CLUECorpus2020
 
-  * 地址：<https://github.com/CLUEbenchmark/CLUECorpus2020> ⭐ 1,023 | 🐛 10 | 📅 2026-02-06
+  * 地址：<https://github.com/CLUEbenchmark/CLUECorpus2020> ⭐ 1,027 | 🐛 10 | 📅 2026-02-06
     ![](https://img.shields.io/github/stars/CLUEbenchmark/CLUECorpus2020.svg)
   * 数据集说明：通过对Common Crawl的中文部分进行语料清洗，最终得到100GB的高质量中文预训练语料，可直接用于预训练、语言模型或语言生成任务以及专用于简体中文NLP任务的小词表。
 
@@ -824,7 +824,7 @@
 
 * seq-monkey-data
 
-  * 地址：<https://github.com/mobvoi/seq-monkey-data> ⭐ 188 | 🐛 3 | 📅 2024-05-20
+  * 地址：<https://github.com/mobvoi/seq-monkey-data> ⭐ 187 | 🐛 3 | 📅 2024-05-20
 
     ![](https://img.shields.io/github/stars/mobvoi/seq-monkey-data.svg)
 
@@ -861,13 +861,13 @@
 
 * Alpaca-CoT：
 
-  * 地址：<https://github.com/PhoebusSi/Alpaca-CoT> ⭐ 2,785 | 🐛 35 | 🌐 Jupyter Notebook | 📅 2023-12-12
+  * 地址：<https://github.com/PhoebusSi/Alpaca-CoT> ⭐ 2,787 | 🐛 35 | 🌐 Jupyter Notebook | 📅 2023-12-12
     ![](https://img.shields.io/github/stars/PhoebusSi/Alpaca-CoT.svg)
   * 数据集说明：统一了丰富的IFT数据（如CoT数据，目前仍不断扩充）、多种训练效率方法（如lora，p-tuning）以及多种LLMs，三个层面上的接口，打造方便研究人员上手的LLM-IFT研究平台。
 
 * pCLUE：
 
-  * 地址：<https://github.com/CLUEbenchmark/pCLUE> ⭐ 508 | 🐛 9 | 🌐 Jupyter Notebook | 📅 2022-10-04
+  * 地址：<https://github.com/CLUEbenchmark/pCLUE> ⭐ 509 | 🐛 9 | 🌐 Jupyter Notebook | 📅 2022-10-04
     ![](https://img.shields.io/github/stars/CLUEbenchmark/pCLUE.svg)
   * 数据集说明：基于提示的大规模预训练数据集，用于多任务学习和零样本学习。包括120万训练数据，73个Prompt，9个任务。
 
@@ -878,7 +878,7 @@
 
 * BELLE-data-1.5M：
 
-  * 地址：<https://github.com/LianjiaTech/BELLE/tree/main/data/1.5M> ⭐ 8,255 | 🐛 105 | 🌐 HTML | 📅 2024-10-16
+  * 地址：<https://github.com/LianjiaTech/BELLE/tree/main/data/1.5M> ⭐ 8,237 | 🐛 105 | 🌐 HTML | 📅 2024-10-16
     ![](https://img.shields.io/github/stars/LianjiaTech/BELLE.svg)
   * 数据集说明：通过self-instruct生成，使用了中文种子任务，以及openai的text-davinci-003接口,涉及175个种子任务
 
@@ -890,7 +890,7 @@
 
 * Chinese medical dialogue data：
 
-  * 地址：<https://github.com/Toyhom/Chinese-medical-dialogue-data> ⭐ 1,787 | 🐛 6 | 🌐 Python | 📅 2023-08-18
+  * 地址：<https://github.com/Toyhom/Chinese-medical-dialogue-data> ⭐ 1,793 | 🐛 6 | 🌐 Python | 📅 2023-08-18
     ![](https://img.shields.io/github/stars/Toyhom/Chinese-medical-dialogue-data.svg)
   * 数据集说明：中文医疗对话数据集，包括：\<Andriatria\_男科> 94596个问答对 \<IM\_内科> 220606个问答对 \<OAGD\_妇产科> 183751个问答对 \<Oncology\_肿瘤科> 75553个问答对 \<Pediatric\_儿科> 101602个问答对 \<Surgical\_外科> 115991个问答对 总计 792099个问答对。
 
@@ -902,7 +902,7 @@
 
 * Alpaca-GPT-4:
 
-  * 地址：<https://github.com/Instruction-Tuning-with-GPT-4/GPT-4-LLM> ⭐ 4,329 | 🐛 13 | 🌐 HTML | 📅 2023-06-11
+  * 地址：<https://github.com/Instruction-Tuning-with-GPT-4/GPT-4-LLM> ⭐ 4,327 | 🐛 13 | 🌐 HTML | 📅 2023-06-11
     ![](https://img.shields.io/github/stars/Instruction-Tuning-with-GPT-4/GPT-4-LLM.svg)
   * 数据集说明：Alpaca-GPT-4 是一个使用 self-instruct 技术，基于 175 条中文种子任务和 GPT-4 接口生成的 50K 的指令微调数据集。
 
@@ -931,7 +931,7 @@
 
 * SmileConv
 
-  * 地址：<https://github.com/qiuhuachuan/smile> ⭐ 538 | 🐛 2 | 🌐 Python | 📅 2024-11-17
+  * 地址：<https://github.com/qiuhuachuan/smile> ⭐ 539 | 🐛 2 | 🌐 Python | 📅 2024-11-17
     ![](https://img.shields.io/github/stars/qiuhuachuan/smile.svg)
   * 数据集说明：数据集通过ChatGPT改写真实的心理互助 QA为多轮的心理健康支持多轮对话（single-turn to multi-turn inclusive language expansion via ChatGPT），该数据集含有56k个多轮对话，其对话主题、词汇和篇章语义更加丰富多样，更加符合在长程多轮对话的应用场景。
 
@@ -945,7 +945,7 @@
 
 * GPT-4-LLM
 
-  * 地址：<https://github.com/Instruction-Tuning-with-GPT-4/GPT-4-LLM> ⭐ 4,329 | 🐛 13 | 🌐 HTML | 📅 2023-06-11
+  * 地址：<https://github.com/Instruction-Tuning-with-GPT-4/GPT-4-LLM> ⭐ 4,327 | 🐛 13 | 🌐 HTML | 📅 2023-06-11
     ![](https://img.shields.io/github/stars/Instruction-Tuning-with-GPT-4/GPT-4-LLM.svg)
   * 数据集说明：该项目开源了由GPT4生成的多种数据集，包括通过GPT4生成的中英PPO数据，可以用于奖励模型的训练。
 
@@ -966,7 +966,7 @@
 
 * UltraFeedback
 
-  * 地址：<https://github.com/OpenBMB/UltraFeedback> ⭐ 375 | 🐛 12 | 🌐 Python | 📅 2023-12-29
+  * 地址：<https://github.com/OpenBMB/UltraFeedback> ⭐ 374 | 🐛 12 | 🌐 Python | 📅 2023-12-29
     ![](https://img.shields.io/github/stars/OpenBMB/UltraFeedback.svg)
   * 数据集说明：该数据集是一个大规模、细粒度、多样化的偏好数据集，用于训练强大的奖励模型和批评者模型。该工作从各种资源（包括UltraChat、ShareGPT、Evol-Instruct、TruthfulQA、FalseQA和FLAN，数据集统计数据请参见此处）中收集了约64k条提示。然后使用这些提示来查询多个LLM（模型列表请参见此处），并为每个提示生成4个不同的回复，从而得到总共256k个样本。
 
@@ -974,13 +974,13 @@
 
 * DeepSpeed Chat：
 
-  * 地址：<https://github.com/microsoft/DeepSpeed/tree/master/blogs/deepspeed-chat> ⭐ 43,383 | 🐛 1,599 | 🌐 Python | 📅 2026-12-02
+  * 地址：<https://github.com/microsoft/DeepSpeed/tree/master/blogs/deepspeed-chat> ⭐ 43,533 | 🐛 1,613 | 🌐 Python | 📅 2027-01-02
     ![](https://img.shields.io/github/stars/microsoft/DeepSpeed.svg)
   * 简介：该项目提供了一键式RLHF训练框架，只需一个脚本即可实现多个训练步骤，包括SFT，奖励模型微调和基于人类反馈的强化学习（RLHF），此外还实现了DeepSpeed HE，统一的高效混合引擎，达到训练和推理引擎之间的过渡是无缝的。
 
 * LLaMA Efficient Tuning：
 
-  * 地址：<https://github.com/hiyouga/LLaMA-Efficient-Tuning> ⭐ 76,358 | 🐛 1,286 | 🌐 Python | 📅 2026-12-01
+  * 地址：<https://github.com/hiyouga/LLaMA-Efficient-Tuning> ⭐ 76,771 | 🐛 1,427 | 🌐 Python | 📅 2027-01-01
     ![](https://img.shields.io/github/stars/hiyouga/LLaMA-Efficient-Tuning.svg)
   * 简介：该项目提供了易于使用的基于PEFT的LLaMA微调框架，实现了包括全参数，LoRA，QLoRA等的预训练，指令微调和RLHF，并支持LLaMA, BLOOM, Falcon, Baichuan, InternLM等底座模型。
 
@@ -1000,13 +1000,13 @@
 
 * vLLM：
 
-  * 地址：<https://github.com/vllm-project/vllm> ⭐ 98,040 | 🐛 11,641 | 🌐 Python | 📅 2026-12-02
+  * 地址：<https://github.com/vllm-project/vllm> ⭐ 100,040 | 🐛 15,181 | 🌐 Python | 📅 2027-01-01
     ![](https://img.shields.io/github/stars/vllm-project/vllm.svg)
   * 简介：适用于大批量Prompt输入，并对推理速度要求高的场景。吞吐量比HuggingFace Transformers高14x-24倍，比HuggingFace Text Generation Inference（TGI）高2.2x-2.5倍，实现了Continuous batching和PagedAttention等技巧。但该框架对适配器（LoRA、QLoRA等）的支持不友好且缺少权重量化。
 
 * DeepSpeed-MII：
 
-  * 地址：<https://github.com/microsoft/DeepSpeed-MII> ⭐ 2,113 | 🐛 210 | 🌐 Python | 📅 2025-06-30
+  * 地址：<https://github.com/microsoft/DeepSpeed-MII> ⭐ 2,115 | 🐛 210 | 🌐 Python | 📅 2025-06-30
     ![](https://img.shields.io/github/stars/microsoft/DeepSpeed-MII.svg)
   * 简介：支持多个机器之间的负载均衡，支持不同的模型库（如Hugging Face、FairSeq等），支持模型量化推理。
 
@@ -1018,43 +1018,43 @@
 
 * CTranslate2
 
-  * 地址：<https://github.com/OpenNMT/CTranslate2> ⭐ 4,777 | 🐛 278 | 🌐 C++ | 📅 2026-12-02
+  * 地址：<https://github.com/OpenNMT/CTranslate2> ⭐ 4,824 | 🐛 287 | 🌐 C++ | 📅 2026-12-30
     ![](https://img.shields.io/github/stars/OpenNMT/CTranslate2.svg)
   * 简介：基于C++和python的推理框架，支持在CPU和GPU上并行和异步执行，且支持prompt缓存及量化。但缺少对适配器（LoRA、QLoRA等）的支持。
 
 * OpenLLM
 
-  * 地址：<https://github.com/bentoml/OpenLLM> ⭐ 12,621 | 🐛 26 | 🌐 Python | 📅 2026-11-23
+  * 地址：<https://github.com/bentoml/OpenLLM> ⭐ 12,645 | 🐛 27 | 🌐 Python | 📅 2026-12-21
     ![](https://img.shields.io/github/stars/bentoml/OpenLLM.svg)
   * 简介：支持将要部署的LLM连接多个适配器，可以实现只使用一个底座模型来执行多个特定的任务；支持量化推理和LangChain集成。但对批处理和分布式推理的支持相对不友好。
 
 * MNN LLM
 
-  * 地址：<https://github.com/alibaba/MNN> ⭐ 16,690 | 🐛 127 | 🌐 C++ | 📅 2026-12-02
+  * 地址：<https://github.com/alibaba/MNN> ⭐ 16,908 | 🐛 289 | 🌐 C++ | 📅 2026-12-31
     ![](https://github.com/alibaba/MNN.svg)
   * 简介：主要支持不同端侧设备上高效推理，包括移动设备（iOS或Android设备）、PC设备等的高效推理。支持CPU/GPU加速，支持加载多个Lora模型。使用教程：<https://mnn-docs.readthedocs.io/en/latest/transformers/llm.html>
 
 * MLC LLM
 
-  * 地址：<https://github.com/mlc-ai/mlc-llm> ⭐ 23,489 | 🐛 371 | 🌐 Python | 📅 2026-11-21
+  * 地址：<https://github.com/mlc-ai/mlc-llm> ⭐ 23,766 | 🐛 406 | 🌐 Python | 📅 2026-12-12
     ![](https://img.shields.io/github/stars/mlc-ai/mlc-llm.svg)
   * 简介：支持不同平台上的不同设备部署推理，包括移动设备（iOS或Android设备等）的高效推理，压缩等。但对大规模批量调用相对不友好。
 
 * LightLLM：
 
-  * 地址：<https://github.com/ModelTC/lightllm> ⭐ 4,379 | 🐛 170 | 🌐 Python | 📅 2026-12-02
+  * 地址：<https://github.com/ModelTC/lightllm> ⭐ 4,397 | 🐛 383 | 🌐 Python | 📅 2027-01-01
     ![](https://img.shields.io/github/stars/ModelTC/lightllm.svg)
   * 简介：一个基于 Python 的 LLM（大型语言模型）推理和服务框架，该框架采用轻量级设计、易于扩展和高速性能，LightLLM引入了一种更细粒度的kv cache管理算法 TokenAttention，并设计了一个与TokenAttention高效配合的Efficient Router调度实现。在TokenAttention 和 Efficient Router的相互作用下，LightLLM在大部分场景下都能获得比vLLM 和 Text Generation Inference 得到更高的吞吐，部分场景下可以得到4倍左右的性能提升。
 
 * AirLLM：
 
-  * 地址：<https://github.com/lyogavin/Anima/tree/main/air_llm> ⭐ 38 | 🐛 1 | 📅 2024-08-01
+  * 地址：<https://github.com/lyogavin/Anima/tree/main/air_llm> ⭐ 42 | 🐛 1 | 📅 2024-08-01
     ![](https://img.shields.io/github/stars/lyogavin/Anima.svg)
   * 简介：该项目开源了一个优化inference内存的推理框架，可实现4GB单卡GPU可以运行70B大语言模型推理。不需要任何损失模型性能的量化和蒸馏，剪枝等模型压缩，该项目采用了分层推理的技术以在较低的内存下实现大模型推理。
 
 * LMDeploy:
 
-  * 地址：<https://github.com/InternLM/lmdeploy> ⭐ 8,167 | 🐛 697 | 🌐 Python | 📅 2026-12-02
+  * 地址：<https://github.com/InternLM/lmdeploy> ⭐ 8,190 | 🐛 922 | 🌐 Python | 📅 2026-12-31
     ![](https://img.shields.io/github/stars/InternLM/lmdeploy.svg)
   * 简介：该项目支持 LLM（大语言模型）和 VL（视觉语言模型）任务在 NVIDIA 设备上量化、推理和服务。LMDeploy 支持有状态的推理，可以缓存对话，记住历史。它实现了 Persistent Batch(即 Continuous Batch)，Blocked K/V Cache，动态拆分和融合，张量并行，高效的计算 kernel等重要特性。推理性能是 vLLM 的 1.8 倍以上。其 4bit 量化模型推理性能达 FP16 的 2.4 倍以上。
 
@@ -1068,13 +1068,13 @@
 
 * C-Eval: 构造中文大模型的知识评估基准：
 
-  * 地址：<https://github.com/SJTU-LIT/ceval> ⭐ 1,879 | 🐛 7 | 🌐 Python | 📅 2025-07-27
+  * 地址：<https://github.com/SJTU-LIT/ceval> ⭐ 1,883 | 🐛 8 | 🌐 Python | 📅 2025-07-27
     ![](https://img.shields.io/github/stars/SJTU-LIT/ceval.svg)
   * 简介：构造了一个覆盖人文，社科，理工，其他专业四个大方向，52 个学科（微积分，线代 …），从中学到大学研究生以及职业考试，一共 13948 道题目的中文知识和推理型测试集。此外还给出了当前主流中文LLM的评测结果。
 
 * OpenCompass:
 
-  * 地址：<https://github.com/InternLM/opencompass> ⭐ 7,664 | 🐛 352 | 🌐 Python | 📅 2026-12-01
+  * 地址：<https://github.com/InternLM/opencompass> ⭐ 7,739 | 🐛 325 | 🌐 Python | 📅 2026-12-31
     ![](https://img.shields.io/github/stars/InternLM/opencompass.svg)
   * 简介：由上海AI实验室发布的面向大模型评测的一站式平台。主要特点包括：开源可复现；全面的能力维度：五大维度设计，提供 50+ 个数据集约 30 万题的的模型评测方案；丰富的模型支持：已支持 20+ HuggingFace 及 API 模型；分布式高效评测：一行命令实现任务分割和分布式评测，数小时即可完成千亿模型全量评测；多样化评测范式：支持零样本、小样本及思维链评测，结合标准型或对话型提示词模板；灵活化拓展。
 
@@ -1086,13 +1086,13 @@
 
 * GAOKAO-Bench:
 
-  * 地址：<https://github.com/OpenLMLab/GAOKAO-Bench> ⭐ 813 | 🐛 6 | 🌐 Python | 📅 2025-01-07
+  * 地址：<https://github.com/OpenLMLab/GAOKAO-Bench> ⭐ 821 | 🐛 7 | 🌐 Python | 📅 2025-01-07
     ![](https://img.shields.io/github/stars/OpenLMLab/GAOKAO-Bench.svg)
   * 简介：GAOKAO-bench是一个以中国高考题目为数据集，测评大模型语言理解能力、逻辑推理能力的测评框架，收集了2010-2022年全国高考卷的题目，其中包括1781道客观题和1030道主观题，构建起GAOKAO-bench的数据部分。
 
 * AGIEval:
 
-  * 地址：<https://github.com/ruixiangcui/AGIEval> ⭐ 776 | 🐛 9 | 🌐 Python | 📅 2024-06-13
+  * 地址：<https://github.com/ruixiangcui/AGIEval> ⭐ 778 | 🐛 10 | 🌐 Python | 📅 2024-06-13
     ![](https://img.shields.io/github/stars/ruixiangcui/AGIEval.svg)
   * 简介：由微软发布的一项新型基准测试，这项基准选取20种面向普通人类考生的官方、公开、高标准往常和资格考试，包括普通大学入学考试（中国高考和美国 SAT 考试）、法学入学考试、数学竞赛、律师资格考试、国家公务员考试等等。
 
@@ -1109,7 +1109,7 @@
 
 * CMMLU：
 
-  * 地址：<https://github.com/haonan-li/CMMLU> ⭐ 840 | 🐛 6 | 🌐 Python | 📅 2024-12-06
+  * 地址：<https://github.com/haonan-li/CMMLU> ⭐ 840 | 🐛 8 | 🌐 Python | 📅 2024-12-06
     ![](https://img.shields.io/github/stars/haonan-li/CMMLU.svg)
   * 简介：CMMLU是一个综合性的中文评估基准，专门用于评估语言模型在中文语境下的知识和推理能力。CMMLU涵盖了从基础学科到高级专业水平的67个主题。它包括：需要计算和推理的自然科学，需要知识的人文科学和社会科学,以及需要生活常识的中国驾驶规则等。此外，CMMLU中的许多任务具有中国特定的答案，可能在其他地区或语言中并不普遍适用。因此是一个完全中国化的中文测试基准。
 
@@ -1121,7 +1121,7 @@
 
 * chinese-llm-benchmark：
 
-  * 地址：<https://github.com/jeinlee1991/chinese-llm-benchmark> ⭐ 6,538 | 🐛 18 | 📅 2026-11-27
+  * 地址：<https://github.com/jeinlee1991/chinese-llm-benchmark> ⭐ 6,555 | 🐛 17 | 📅 2026-12-31
     ![](https://img.shields.io/github/stars/jeinlee1991/chinese-llm-benchmark.svg)
   * 简介：中文大模型能力评测榜单：覆盖百度文心一言、chatgpt、阿里通义千问、讯飞星火、belle / chatglm6b 等开源大模型，多维度能力评测。不仅提供能力评分排行榜，也提供所有模型的原始输出结果！
 
@@ -1133,7 +1133,7 @@
 
 * PromptCBLUE: 中文医疗场景的LLM评测基准
 
-  * 地址：<https://github.com/michael-wzhu/PromptCBLUE> ⭐ 396 | 🐛 5 | 🌐 Python | 📅 2024-01-23
+  * 地址：<https://github.com/michael-wzhu/PromptCBLUE> ⭐ 395 | 🐛 5 | 🌐 Python | 📅 2024-01-23
     ![](https://img.shields.io/github/stars/michael-wzhu/PromptCBLUE.svg)
   * 简介：为推动LLM在医疗领域的发展和落地，由华东师范大学联合阿里巴巴天池平台，复旦大学附属华山医院，东北大学，哈尔滨工业大学（深圳），鹏城实验室与同济大学推出PromptCBLUE评测基准, 将16种不同的医疗场景NLP任务全部转化为基于提示的语言生成任务,形成首个中文医疗场景的LLM评测基准。
 
@@ -1149,13 +1149,13 @@
 
 * HuggingLLM：
 
-  * 地址：<https://github.com/datawhalechina/hugging-llm> ⭐ 3,061 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-06-16
+  * 地址：<https://github.com/datawhalechina/hugging-llm> ⭐ 3,058 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-06-16
     ![](https://img.shields.io/github/stars/datawhalechina/hugging-llm.svg)
   * 简介：介绍 ChatGPT 原理、使用和应用，降低使用门槛，让更多感兴趣的非NLP或算法专业人士能够无障碍使用LLM创造价值。
 
 * LLMsPracticalGuide：
 
-  * 地址：<https://github.com/Mooler0410/LLMsPracticalGuide> ⭐ 10,217 | 🐛 16 | 📅 2026-04-08
+  * 地址：<https://github.com/Mooler0410/LLMsPracticalGuide> ⭐ 10,223 | 🐛 18 | 📅 2026-04-08
     ![](https://img.shields.io/github/stars/Mooler0410/LLMsPracticalGuide.svg)
   * 简介：该项目提供了关于LLM的一系列指南与资源精选列表，包括LLM发展历程、原理、示例、论文等。
 
@@ -1163,7 +1163,7 @@
 
 * 面向开发者的 LLM 入门课程：
 
-  * 地址：<https://github.com/datawhalechina/prompt-engineering-for-developers> ⭐ 24,963 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2025-06-12
+  * 地址：<https://github.com/datawhalechina/prompt-engineering-for-developers> ⭐ 25,097 | 🐛 17 | 🌐 Jupyter Notebook | 📅 2026-12-07
     ![](https://img.shields.io/github/stars/datawhalechina/prompt-engineering-for-developers.svg)
   * 简介：一个中文版的大模型入门教程，围绕吴恩达老师的大模型系列课程展开，主要包括：吴恩达《ChatGPT Prompt Engineering for Developers》课程中文版，吴恩达《Building Systems with the ChatGPT API》课程中文版，吴恩达《LangChain for LLM Application Development》课程中文版等。
 
@@ -1187,13 +1187,13 @@
 
 * OpenAI Cookbook：
 
-  * 地址：<https://github.com/openai/openai-cookbook> ⭐ 77,605 | 🐛 380 | 🌐 Jupyter Notebook | 📅 2026-12-01
+  * 地址：<https://github.com/openai/openai-cookbook> ⭐ 78,924 | 🐛 9 | 🌐 Python | 📅 2027-01-01
     ![](https://img.shields.io/github/stars/openai/openai-cookbook.svg)
   * 简介：该项目是OpenAI提供的使用OpenAI API的示例和指导，其中包括如何构建一个问答机器人等教程，能够为从业人员开发类似应用时带来指导。
 
 * 构筑大语言模型应用：应用开发与架构设计：
 
-  * 地址：<https://github.com/phodal/aigc> ⭐ 1,648 | 🐛 1 | 🌐 Rust | 📅 2024-01-23
+  * 地址：<https://github.com/phodal/aigc> ⭐ 1,653 | 🐛 1 | 🌐 Rust | 📅 2024-01-23
     ![](https://img.shields.io/github/stars/phodal/aigc.svg)
   * 简介：该项目开源了一本关于 LLM 在真实世界应用的开源电子书，介绍了大语言模型的基础知识和应用，以及如何构建自己的模型。其中包括Prompt的编写、开发和管理，探索最好的大语言模型能带来什么，以及LLM应用开发的模式和架构设计。
 
@@ -1201,13 +1201,13 @@
 
 * LLMs九层妖塔：
 
-  * 地址：<https://github.com/km1994/LLMsNineStoryDemonTower> ⭐ 2,161 | 🐛 1 | 📅 2024-03-30
+  * 地址：<https://github.com/km1994/LLMsNineStoryDemonTower> ⭐ 2,160 | 🐛 1 | 📅 2024-03-30
     ![](https://img.shields.io/github/stars/km1994/LLMsNineStoryDemonTower.svg)
   * 简介：ChatGLM、Chinese-LLaMA-Alpaca、MiniGPT-4、FastChat、LLaMA、gpt4all等实战与经验。
 
 * llm-action：
 
-  * 地址：<https://github.com/liguodongiot/llm-action> ⭐ 25,318 | 🐛 20 | 🌐 HTML | 📅 2026-10-14
+  * 地址：<https://github.com/liguodongiot/llm-action> ⭐ 25,356 | 🐛 19 | 🌐 HTML | 📅 2026-10-14
     ![](https://img.shields.io/github/stars/liguodongiot/llm-action.svg)
   * 简介：该项目提供了一系列LLM实战的教程和代码，包括LLM的训练、推理、微调以及LLM生态相关的一些技术文章等。
 
@@ -1218,14 +1218,14 @@
 
 * 书生·浦语大模型实战营
 
-  * 地址：<https://github.com/InternLM/tutorial> ⭐ 1,985 | 🐛 806 | 🌐 Python | 📅 2026-04-22
+  * 地址：<https://github.com/InternLM/tutorial> ⭐ 1,985 | 🐛 799 | 🌐 Python | 📅 2026-04-22
   * 简介：该课程由上海人工智能实验室重磅推出。课程包括大模型微调、部署与评测全链路，目的是为广大开发者搭建大模型学习和实践开发的平台。
 
   ### 8. <a name='相关仓库'></a>相关仓库
 
 * FindTheChatGPTer：
 
-  * 地址：<https://github.com/chenking2020/FindTheChatGPTer> ⭐ 2,005 | 🐛 8 | 📅 2023-08-14
+  * 地址：<https://github.com/chenking2020/FindTheChatGPTer> ⭐ 2,004 | 🐛 8 | 📅 2023-08-14
     ![](https://img.shields.io/github/stars/chenking2020/FindTheChatGPTer.svg)
   * 简介：ChatGPT爆火，开启了通往AGI的关键一步，本项目旨在汇总那些ChatGPT的开源平替们，包括文本大模型、多模态大模型等，为大家提供一些便利。
 
@@ -1237,7 +1237,7 @@
 
 * Awesome-AITools：
 
-  * 地址：<https://github.com/ikaijua/Awesome-AITools> ⭐ 6,401 | 🐛 31 | 🌐 Python | 📅 2026-12-02
+  * 地址：<https://github.com/ikaijua/Awesome-AITools> ⭐ 6,491 | 🐛 258 | 🌐 Python | 📅 2026-12-31
     ![](https://img.shields.io/github/stars/ikaijua/Awesome-AITools.svg)
   * 简介：收藏整理了AI相关的实用工具、评测和相关文章。
 
@@ -1249,31 +1249,31 @@
 
 * Awesome Totally Open Chatgpt：
 
-  * 地址：<https://github.com/nichtdax/awesome-totally-open-chatgpt> ⭐ 4,821 | 🐛 8 | 📅 2023-05-03
+  * 地址：<https://github.com/nichtdax/awesome-totally-open-chatgpt> ⭐ 4,822 | 🐛 10 | 📅 2023-05-03
     ![](https://img.shields.io/github/stars/nichtdax/awesome-totally-open-chatgpt.svg)
   * 简介：This repo record a list of totally open alternatives to ChatGPT.
 
 * Awesome-LLM：
 
-  * 地址：<https://github.com/Hannibal046/Awesome-LLM> ⭐ 27,533 | 🐛 461 | 📅 2025-07-31
+  * 地址：<https://github.com/Hannibal046/Awesome-LLM> ⭐ 27,580 | 🐛 512 | 📅 2025-07-31
     ![](https://img.shields.io/github/stars/Hannibal046/Awesome-LLM.svg)
   * 简介：This repo is a curated list of papers about large language models, especially relating to ChatGPT. It also contains frameworks for LLM training, tools to deploy LLM, courses and tutorials about LLM and all publicly available LLM checkpoints and APIs.
 
 * DecryptPrompt：
 
-  * 地址：<https://github.com/DSXiangLi/DecryptPrompt> ⭐ 3,453 | 🐛 2 | 📅 2026-11-16
+  * 地址：<https://github.com/DSXiangLi/DecryptPrompt> ⭐ 3,453 | 🐛 5 | 📅 2026-12-29
     ![](https://img.shields.io/github/stars/DSXiangLi/DecryptPrompt.svg)
   * 简介：总结了Prompt\&LLM论文，开源数据&模型，AIGC应用。
 
 * Awesome Pretrained Chinese NLP Models：
 
-  * 地址：<https://github.com/lonePatient/awesome-pretrained-chinese-nlp-models> ⭐ 5,617 | 🐛 5 | 🌐 Python | 📅 2026-08-30
+  * 地址：<https://github.com/lonePatient/awesome-pretrained-chinese-nlp-models> ⭐ 5,623 | 🐛 5 | 🌐 Python | 📅 2026-08-30
     ![](https://img.shields.io/github/stars/lonePatient/awesome-pretrained-chinese-nlp-models.svg)
   * 简介：收集了目前网上公开的一些高质量中文预训练模型。
 
 * ChatPiXiu：
 
-  * 地址：<https://github.com/catqaq/ChatPiXiu> ⭐ 268 | 🐛 6 | 📅 2024-12-10
+  * 地址：<https://github.com/catqaq/ChatPiXiu> ⭐ 269 | 🐛 6 | 📅 2024-12-10
     ![](https://img.shields.io/github/stars/catqaq/ChatPiXiu.svg)
   * 简介：该项目旨在打造全面且实用的ChatGPT模型库和文档库。当前V1版本梳理了包括：相关资料调研+通用最小实现+领域/任务适配等。
 
@@ -1285,31 +1285,31 @@
 
 * LLMs-In-China：
 
-  * 地址：<https://github.com/wgwang/LLMs-In-China> ⭐ 6,485 | 🐛 17 | 📅 2024-11-30
+  * 地址：<https://github.com/wgwang/LLMs-In-China> ⭐ 6,477 | 🐛 19 | 📅 2024-11-30
     ![](https://img.shields.io/github/stars/wgwang/LLMs-In-China.svg)
   * 简介：该项目旨在记录中国大模型发展情况，同时持续深度分析开源开放的大模型以及数据集的情况。
 
 * BMList：
 
-  * 地址：<https://github.com/OpenBMB/BMList> ⭐ 344 | 🐛 1 | 🌐 Python | 📅 2026-07-07
+  * 地址：<https://github.com/OpenBMB/BMList> ⭐ 345 | 🐛 1 | 🌐 Python | 📅 2026-07-07
     ![](https://img.shields.io/github/stars/OpenBMB/BMList.svg)
   * 简介：该项目收集了参数量超过10亿的大模型，并梳理了各个大模型的适用模态、发布的机构、适合的语种，参数量和开源地址、API等信息。
 
 * awesome-free-chatgpt：
 
-  * 地址：<https://github.com/LiLittleCat/awesome-free-chatgpt> ⭐ 21,397 | 🐛 130 | 🌐 Python | 📅 2025-06-23
+  * 地址：<https://github.com/LiLittleCat/awesome-free-chatgpt> ⭐ 21,445 | 🐛 145 | 🌐 Python | 📅 2025-06-23
     ![](https://img.shields.io/github/stars/LiLittleCat/awesome-free-chatgpt.svg)
   * 简介：该项目收集了免费的 ChatGPT 镜像网站列表，ChatGPT的替代方案，以及构建自己的ChatGPT的教程工具等。
 
 * Awesome-Domain-LLM：
 
-  * 地址：<https://github.com/luban-agi/Awesome-Domain-LLM> ⭐ 2,580 | 🐛 1 | 📅 2023-12-26
+  * 地址：<https://github.com/luban-agi/Awesome-Domain-LLM> ⭐ 2,579 | 🐛 1 | 📅 2023-12-26
     ![](https://img.shields.io/github/stars/luban-agi/Awesome-Domain-LLM.svg)
   * 简介：该项目收集和梳理垂直领域的开源模型、数据集及评测基准。
 
 * Awesome AI Startups：
 
-  * 地址：<https://github.com/nowork-studio/awesome-ai-startups> ⭐ 174 | 🐛 92 | 📅 2026-12-01
+  * 地址：<https://github.com/nowork-studio/awesome-ai-startups> ⭐ 293 | 🐛 14 | 📅 2027-01-01
     ![](https://img.shields.io/github/stars/nowork-studio/awesome-ai-startups.svg)
   * 简介：独立开发者创建的 AI 创业产品精选列表，涵盖自筹资金、种子轮前和天使轮融资的产品。
 
@@ -1325,4 +1325,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
